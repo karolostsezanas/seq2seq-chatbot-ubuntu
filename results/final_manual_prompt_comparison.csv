@@ -1,0 +1,7 @@
+prompt,model1_output,model2_output
+how do i install ubuntu?,i think it s a,you can install the package
+my wireless is not working,i you have to,what you have to do ?
+how do i update packages?,you can to the,sudo apt-get install sudo apt-get dist-upgrade
+i cannot connect to the internet,you can t the the,what is the problem ?
+what is the command to list files?,you can to the the,sudo apt-get install --reinstall --purge
+how do i fix broken packages?,you can to the,sudo apt-get install sudo apt-get dist-upgrade

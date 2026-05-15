@@ -1,0 +1,1001 @@
+source_text,reference_target,model1_output,model2_output
+just tried. menu still lacks of firefox,how did you install firefox?,i you have to ?,i you t think it s a
+i did install php,if you install php4 in should add them automaticly,i m not sure,you can t to install the
+or you whont use all your ram,yeah i want to use all my ram,"i , i , i i m",i have a idea of ram
+says not used,does it say why?,i m not sure,what is the problem ?
+you have to get winetricks from somewhere else. i have the it in the wine ppa,i have no clue what that means...i'm a newb at this,i m not sure what i m,"i , i ll try that"
+"yes, and it's also much less stable","thanks. time to nuke this system then. it keeps hanging, and it crashed earlier.",i m not sure what i was,"i have a idea , but i have a amd athlon"
+you told me to use acpi=off right?,"no, i told you to verify the cd first. then use the alternate cd if necessary",i m not sure what you re doing,"i , t think i have a , but i don t know what"
+"i rather have root, is more secure","whatever you desire, it is your machine",you can t the the,you can t root root root root root root root root root root root root root root root root root root root root root root root root root root root
+i can't get to the homepage either,what on earth would you need that for?,i think you can to the the,you can t the to the
+"hi guys , i wanna know if there is still something like a mentor , i find it difficult to find my way in this huge learning curve ..","you can pm me anytime i here, i'm glad to help out newbies :d i also have a few im services",i think you can to the the,you can use a proxy for that
+and now i no longer have openoffice 1.1.3 show up in the office sectopn... and neither did it install openoffice 2.0,try this: mv ~/.xauthority ~/.trash,i you have to,i you have to install the latest version
+﻿guys how i can access root files on hardy 8.04???,root files are in the file system or / .. open nautilus and file system will be listed in the sidebar,you can to the the,"sudo su , sudo sudo -i"
+"no, but i can ssh if i have to go back",what happens when you try to boot from an old kernel? or are none in the boot menu?,i you have to do with the,you can use ssh to ssh server
+maybe its a problem with the german one,quite possibly. you might want to try another one near you,"i , i , i","i , i ll try it"
+"i you try to pull in fluxbox without x, x will piggyback","it pulls in a bunch of x libs but not the x server, unless i'm missing something in apt-cache depends","i , i it s a","i , i ll try that"
+it's hosed.,hosed. i do love technical talk :),i m not sure,"i , i , i"
+how can i update java?,maybe u can d/w java bin ur self ?,you can use the,you can install it from adobe.com
+what is the preferred method of installing j2re on ubuntu?,there's a faq on the website i think,"i , i , but i don t know",i think you can use the
+i feel that this will turn into a beer discussion.,"yes, we should retreat like responsible on topic humans.",i m not sure what you re doing,"i , i ll try it"
+so every ati has this problem? i guess i'm just confused on why ati has better 'support' if something like compiz doesn't work well.,"who told you that? nvidia has tons of issues that will hold them back, but at the moment, they have the most mature driver",i m not sure what it is,i m not sure what you re talking about
+that's how you do it...,": i discover linux and wanted to change prompt colors. i found these alias so i wonder what if i add others, that's all ;)",i m not,i have a look at the
+i am getting multiple values starting from 342fps to 2739,"mmmh ok, so when you make glxgears start another terminale, and write top and see utilisation of processor by glxgears",i think t know,you can t to the the
+handbrake is an outdated piece of crap,you have a better program for video compression / conversion?,i m not sure what i was,"i , i , i"
+what does it mean if while booting during the bash it says 'file system is not clean' ? cuz b4 wow crashed and froze my comp it was clean lol,it must mean dirty then,"i , i the same thing",you can t the the file
+so you tried my webpage and it did not load?,is your puter that hosted apache have an ip address that is routable? not like 192.x.x or 172.x.x or 10.x.x.x ?,"i , i it s not","i , i , i"
+what happned to sunshine's system??? and hats off for your efforts. can he chroot?,i wish i knew which of his partitions was /,i m not sure what you re talking about,"i , t think i can get it to"
+have you tried running 'sudo update-grub'?,"not once it installed, but the thing is i don't think the mapping is correct.",i m not sure what it is,"i , i i t know how to do that"
+"your crontab isnt going to run right now, look at the time.",sudo crontab -u root -e,"i , i , i , i","i , i ll try it"
+it isn't listed as a bug in 8.04?,yeah that's why i'm confused,i m not sure what you mean,"i , it s not a bug"
+what does it mean to fwcutter the drivers?,i think it means 'cut out' the actual information that linux needs to use,"i , i m not sure","i have no idea , i"
+open or closed source?,i installed them using envyng..,i m not sure,i don t think i have to
+"i used a windows, during the installation (vista) i had the option to delete",: do you mean the vista install program deleted the entire mint partition?,"i , you can t it to the","i , i , i"
+"it'll remove packages if necessary, but it won't ever look at the gutsy repo's",right.. but if you change the sources.list then do dist-upgrade.. it works like normal yes?,"i , i , i , i","i , i ll try it"
+"although i do not use it much, i kept the express gate partition to learn more about splashtop","the manual talks about a 'recovery partition' but it does cite windows (not present on this notebook), it says to hit f9 at boot but i already tried that",i you have to do with the ?,"i think you have a swap partition , and it s not a"
+i dont even know how to figure that out ;'(,system - preferences - hardware info,you you want to do,"you can t to it , but it s not the"
+"if you mount it in /etc/fstab, /home/you is /home/you","i have to put /home/me, not just /home?","i , i , i , i","i , i , i"
+whats it called when a command-line is controlled remotely from another computer on the internet?,ssh is probably what you're getting at.,i is a good idea to do with the,"i , t think it s a"
+warty ?? that is so old.,"jrib, indeed, but if you check /etc/lightdm/unity-greeter.conf, you'll see the background is the warty one","i , i , i","i , t think i have to"
+which public key is safer between rsa or dsa?,that's what it is.,i is a good idea,"i , t think you can t use the"
+"you mean for entire display, not just elements, right?",- i can do the settings in catalyst but sinces it looses the setting upon reboot i feel the need to know where it's stored,i m not sure what you re doing,"i , i , but i don t think it s a"
+so it hang (forever) until i killed it with ctrl-c,try synaptic. it has a great option to automatically fix broken dependencies,"i , i it s not",you can t the the file you extracted the
+"sorry, i meant the partition table","oh, then my statement still stands with everything replaced.","i , i , i","i , t know , but i"
+hey does anybody know how to make my battery last even longer ??? i have about 7.5hrs on ubuntu 10.10 fluxbox,"thats pretty good for a 9cell battery on any device,",i think you can to install the,you can use the to use the
+explains it a bit,i can see that php-imap is not there (in universe) but is there any way i can get it installed?,i m not sure,i i have a it s a bit of
+"i dunno, let me google dsdt files. heh, it's ubuntu on a c2d macbook. :)",its all about the dsdt file :),"i , i , i","i , i ll have to go to the"
+how do i go about mounting a usb drive? i keep getting this message on all ports: 'invalid mount option when attempting to mount the volume 'kingston'.',is your ubuntu stock?,i think it s a,i think you can to mount the partition
+without reformating?,it's possible but not recommended,i m not sure,"yes , but i don t know what you re talking about"
+"if i want to install mediawiki in my website , should i be ghosting it from my home , or can i use other webhosting solutions",i would always recomment a hosting service... it's much more convenient,i you t have to,"i , you have to install it"
+this is 98se. i upgraded her to 2k but it was 'somehow different' ;),she loves all that macromedia stuff and it is hard to sell her on bluefish :),"i , you you have to do ?",i you t have a problem with the
+pkill finds the process for you and kills it,so does killall ..?,"i , i , i","i , i i i have to do that"
+the package 'manpages' is installed,do you get anything from 'alias man' ?,"i , i it s","i , i , i"
+so i dont need future expansion area,just what i think as i duuno the exact as it still depends per system,i m not sure what you mean,"i , i ll try it"
+do you even know what ssh-copy-id does?,mkdir: cannot create directory `.ssh': permission denied,"i , i m not sure","i have no idea , i"
+"hello i finnaly got network manager *gnome to install,but it doesnt add it self to the menu",open alacarte and look around,you can t the the right ?,what do you mean ?
+tried it already,i got curious and tried it on my machine (nvidia 7900). worked right away. what video card do you have?,i m not sure,"i , i , i"
+"my ubuntu one just doesn't seem to work, i put files in the folder and they don't appear in the web interface",the people in #ubuntuone might be better help :),i think you can t it in the,i think you can to in the
+did you do 'apt-get build-dep kopete'?,but i run sudo apt-get install autoconf and install the 2.61-3 version then i run also apt-get update and apt-get upgrade but still get the same error,i m not sure,"i have no idea , i"
+'tcp' in the filter box works for me...unless there's more to what you need,i'd prefer something more like a command-line thing that shows me each data sent after the other.,"i , i , i i m not sure","i , i ll try that"
+then come back and install the identd server,not sure on how to forward the port but i will read up on it,"i , i it s not","i , i , i"
+can you do 'sudo apt-get install --reinstall nvidia-glx-legacy',"i think so, but when i go into the recovery mode, how can it enable the network connection in command line?",i i have to do it,i i ll try that
+when i try this nothing happens,"thats odd, what version of gdesklets do you have?",you you have to,did you try the ?
+i have it but i cant find tvtime in it,"i doubt you have it, then.","i , i it s not",what is the problem ?
+can you please in the future use pastebin?,"ok fine, i didn't think it was that long though.","i , i , i m not sure","i , i i just got it to the"
+"alternatively, you could reformat the drive to ext3/4 (would destroy any data on it)",no . data on it are important.,"i , i i can t it","i , i i just want to know how to do it"
+im on webchat.freenode.net :p seemed the easiest way since freenode is literally the only irc server ill ever connect to,well. not a compelling reason to use a webbrowser...,"i , you you have to use the",you can t to use the
+is it me or it's real slow?,the website is under some strain atm,i m not sure what you re doing,"i , it s a bit more than"
+"the dell guide you posted, does that also help with non-dell comps?","-> i have not used it myself, i assume it applies to non-dell pc's",i m not sure what you re doing,"i , i , i"
+my problem is i have a lvm setup across 3 drives and the data i need is on that lvm,then you reed to hit the books and read up on grub so you dont mess that up,"i , you , but i don t know how to do it",you can have to do a mount point of the
+"what happen if i create a soft-raid1 array with ubuntu, then i install windows ext3 drivers on my xp dual-boot ?",you won't probably see ext3 partitions,i you have to install the,you can use the to install the drivers
+email w/ pdf sent,"ok, give me a few minutes to look at it.",i is a,"i , t think you re looking for"
+dconf-tools is already the newest version.,"so what happens what you type dconf-editor in the terminal, under settigns-daemon->plugins->power","i , i","i , i ll try it"
+"yw... although, not entirely sure how i helped :p","well, you brought me on the idea to apt-get update :p",i m not sure what you re doing,"i , i , i"
+it would be so nice if you could choose your environment at the installation,"that would require rather large disks, more like dvds not cds","i , i it s not","i , i ll try it"
+i will have a look at this,"i do not have recent experience with this, since the last time i used a synaptic touchpad was way back in 1997","i , i , i","i , i ll try it"
+check the second top option menu,h ... hey ... ok .. and it says i would need to reboot ... but that looks like what i've been looking for ... i was so close,"i , i","i , i , i"
+"man ln, you are looking for -s option","in my chroot terminal session, i unmounted /media/cdrom which was my /dev/hdc and instead mounted /dev/hdd in its place and the upgrade seems to be away",i m not sure what to do,"i , i i i"
+"i do see the files, and i was going to use the instructions that i found on ubuntu's forums to use the drivers on that cd",ok then you should be able to browse it with ls -lr (that will show you every file and directory),"i , you can t the the",you can have to install the
+i used to be a very active member of da. but i left - bad for them :p,i signed up there for the heck of it but mainly just browse through their stuff whenever i feel like it,"i , i ll try that","i , i you have to do that"
+where can i get beagle?,in lucid i see it in the repo,i think it s a,you can use the to
+"i'll try, thanks for suggestion, brb",- there might alreadybe a sample org.conf in /etc/x11,you you have to use the,you can t to it in the
+"sudo fdisk -l ... see if any say ntfs or mention fat... mount those, come back if you get in trouble :)","it is fat, not ntfs. the mswindows is mswin98se","i , i it s a","i , i , i"
+check the xorg.0.log for this boot,the video card is seen by the computer though.,"i , i , i",i have no idea how to do that
+"just try typing 'sudo cat /etc/sudoers'. if you can read that file (using your user's password of course), then you're a sudoer",i am in the group 'adm' but there is no mention of adm or admin in /etc/sudoers,"i , i ll try that","i , i i t know how to do that"
+"cpanel wants me to set-up keys and stuff so i can use ssh, i don't understand it","from nautilus, edit bookmarks","i , you you have to do with the",you can use ssh to ssh server
+"naah, piv will be fine, more ram would be nice, depending on what else you run on the box",what's piv? basically this box is only used for firefox,"i , i , i , i","i , i , i"
+can anyone tellwhere is the right place to ask for help about this?,"you can ask here, or on #linux",you can t the the,what is the problem ?
+no. i'm not asking for c programming. i'm asking for the headers to be in the right place,every compiler known to mankind has a thing called a search path.,"i you , but i don t know what to do",you can t the the ?
+and you are positive the md5sum for the cd contents matched the posted ones?,tested twice. downlaod match the md5 image. burned cd verrified by k3b. double checked. its good.,"i , i the cd , and i can t it","i have a idea , i i have to do the alternate cd"
+or you could try to look in your router how many connections it can support,"yea, ill be getting a new belkin n1 on monday tho, so i suppose i can wait","i , i i can t it to the",i i have to do that
+good eye lol,"don;t recommend chmod when sudo will do, please",i m not sure,"i know , but i don t think i have a"
+it sure sounds like it is mounted. have you checked mount? you could also run lsof on /dev/sda1,this is a freshly booted live cd,"i , i it s a i have to do with the",i i have to do that ?
+"i have a problem with my splash screen, anyone have any knowledge on this?",what splash screen? the logon screen?,you can t the the,what s the problem ?
+are you on a laptop using a synaptic compatible touchpad?,"yes, but i am using mouse","i , i , but i m not sure","i have a installed , but i have a installed"
+why would chroot tell me things aren't a directory?,chroot only works on directories,i think you can to install the,i don t think you re looking for a bit of
+you said -s the first time then jrib said -l,chrome isn't a package name!,"i , i it s","i , i ll try that"
+"dwonderly - http://pastebin.com/m6fc5dc73 -- so what is /dev/sda2 in translation to (hda,b) ?",what's on /dev/sda1 btw?,i is a the same thing,"i , it s a"
+this depends on the isp iam sure,it loads properly in winxp,i m not sure what you mean,"i , i , i"
+nautilus / edit - preferences / media tab,thank you very much i was searching in the system preferences,i do i do that ?,"i , i , i"
+was talking to majd,then prepend his nick :-),i i have to,"i , i , i"
+and when i use synaptic it also doesnt show,do you have universe enabled?,i you have to do with the,what is the exact command you are using ?
+any more suggestions ?,check the package see what binaries it installed.. or try ubun<tab> and see whats in the path.,you you have to,i m not sure what you re talking about
+how do i mount a iso?,mkdir cd; sudo mount -o loop file.iso cd/,i think it s a,"mount it , then burn it to the"
+there is a site that has all the laptops with success and fail stories of running linux,i haven't got it yet,"i , i , i , i","i , i , but i"
+like sda sdb etc,run 'dmesg' in a terminal when you insert it,i have to do,"i , t think it s a"
+has anyone tried that reactor os?,is that anything to do with ubuntu ?,i m not sure,"i , not sure , but i don t know what"
+i've installed gaim beta3 without ssl support and i need it. how do i uninstall gaim beta3 (it's not in synaptic!)?,how did you install it in the first place?,do you have a installed ?,you can use synaptic and install it
+you need x to use the nvidia driver,i had been using my comp for weeks without issue on the nvidia driver as well so it just seems random,"i , i , i",i have no idea how to do that
+"oh, all of those 4 links are mirrors?",they are differnet mirrors for same thing,i is a good idea,"i , t think that s what i was thinking..."
+"this is a support channel, so people with problems come here",very true. :) but it was a generally question: are poeple like dapper over breezy?,"i , i i m not","i , i , i"
+"also, openoffice doesn't really compare to word 2007",because you might actually work on a real os while being forced to use that single windows app. or your'e a web designer using a bazillion different browsers,i m not sure what you re doing,"i , i you have to"
+then i dunno what is worng ... maybe the permissions of the script ? what happens if you change script owner to root?,[root@ltgs3 zabbix]# sudo -u oracle /etc/zabbix/run_all.sh sudo: unable to execute /etc/zabbix/run_all.sh: permission denied,"i is the a file , i m not sure","i , i , i"
+at the #gnome channel,the command for apt is apt-get,"i , i","i , t think you can"
+"could someone explain it to me now, what do i exactly need to do","sure, but i don't know if nalioth wants to tell it",you can t the the,you need to install the drivers
+or have it listen on two ports?,you could run 'vncserver' several dozen or hundred times if you had the machine to take the load. :),"i , i , i","i , t think i have a firewall"
+and what am i looking for in these log files? i assume some form of error,yes or what driver is loading,i think you can to the the,you can t to the the command line
+ye but dualboot doesn't appeal to me.. its not practical for me at least.,what about a virtual machine?,"i , i , i i m not sure what i was looking for.","i , i , i"
+"- if it wasn't broken before, it probably is now","no, cooking did help, it was okay for about 1.5months, now i get the same artifacts as before cooking.","i , i i can t the the","i , i ll try it"
+or did you turn on the onboard again.,"no, i changed back to onboard in bios","i , i , i","i , i , i"
+"gtk+ is sex, gtk# is sex with handcuffs and blindfolds","what, no whips and chains?","i , i , i","i , i m t know it"
+how do i gp about installing a vnc viewer?,you don't have applications -> internet -> terminal server client ?,i think you can to install,you can use the to
+"i tried many times, but it refused to work",ah well i just disabled the jmicron chipset,i you t have to,what is the exact command line ?
+evolution has all mails and settings in $home/evolution and $home/.gconfig/apps/evolution,"indeed, i'll remove those dirs","i , i , i , i","i , i ll have to do that"
+ok i need to add that right ? cause it isnt added :),no it is in there,"i you , but i don t know what it is",you can use the to install the
+any help is apprechiated,"ah, its bridges the connection from your wireless router to your wireless bridge which then gives you your connection via ethernet. interesting",what do you mean ?,what s the problem ?
+do you need root privileges to use ntfsmount on the commandline? of cours the user must be privileged to access the drive.,"i want it to auto-mount when i click the device in nautilus, but the 'gid=#' option isn't working","i , i , i","i , i i the root password"
+"thanks, logged in over ssh now.",i also suggest checking out keychain,"i , i , i m not sure","i , you can ssh -x , and you can to ssh -x , and then the ssh server"
+what are the developer libraries for sourcecode compiling?,"depends on the package, but a good place to start is build-esential","i , i , but i","i , t think it s a"
+"grub is restored, but not the kernels. vmlinuz-version-generic",have you ran update/upgrade in terminal yet?,"i , i it s","i , i , i"
+i ping ~20ms,where are you running this comman?,i have to do,"i , t think you can ping your router , but i can ping the ip address"
+if i want to rip dvds to my harddrive what file type should i save them in. i want smallest size per quality,avi seems to be popular though this is not really the channel for that,you can t the the,you can use the to install the
+are you sure you need to compile that?,"yes, m4a support :(",i m not sure what you mean,"i have no idea , i"
+pci card? « lspci | grep -i net »,"one sec, have to go check that for you.","i , but i don t know how to do","i , t use it"
+resource id #3,does nc -vvl 8283 give any info if you connect to it?,i have to,"i have no idea , but i"
+"i already advised you, you need nat",ok how do i get this thing you call nat,i m not sure what i was,i have no idea how to do that
+why would someone choose the alternate iso image?,"the alternate is just the installer, no livecd stuff, if that's why you want",i think it s a,"i , it s a"
+could someone please tell me why vim in 6.10 doesn't have syntax hightlighting?,did you try :syntax on ?,i think you can to the the,you can t to it
+i can't add any new icons or applications,all you have to do is drag and drop an item onto it for it to be added,you can t the the,you can use the to the
+so you have 800x600 @56 but you want it at 640x480@60? or am i missing something here,you good with xorg.conf problems?,"i , i , i , i m not sure what it s",i i i m not to
+is that likely?,use knoppix or some similar livecd to boot and then resize.,i m not sure what it is,"i , it s not a"
+it just randomly looks for process with that name and kills it. pid is probably better way of doing it actually :p,so you can just kill lightdm ?,"i , i ll try that , thanks","i , i ll try that"
+i don't have anything called lc_all in my environment,"my mistake, echo $lang",what do you mean ?,"i , i , i"
+momchil- thats not hing to worry about,"i find this really strange, and it' s not just once, they keep on coming: http://imageshack.us/photo/my-images/836/schermafdrukv.png/",i m not sure what i was,"i , i m t know what to do"
+why would these packages be installed if i have no bluetooth module?,i don't know. 'just in case' maybe?,i m not sure what you re doing,i don t think you can have to do it
+"yes, its a path right, or is there a word for that?","no, path it is.",you can t the to the the,"i , i , but i"
+hello... i am trying to apt-get kismet. it is saying it's not found. anyone have any ideas?,you probaly need to add universe repo,you can t the the,what s the problem ?
+does any one know any workaround for the nvidia driver issue being installed but not in use? :),did you check under system => administration => extra drivers?,"i , you , but it s not",i think you can have to
+something really simple?,"yes, it just need to be accurate",i m not sure,"i , t think you can have to do a script to the"
+once its updated then it is no longer beta.,for the 7.04b seems unusually slow,i i have to do it,"i , i , i"
+it seems like you have two versions of glib installed and it only sees 2.10.3,"how do i remove one, and which one?","i , i i m not sure what i was looking for","i , i ll have to install the"
+how much money do i save by buying a ubuntu pre-installed computer as supposed to computer with windows?,varies...on my laptop is was ~ 40 usd,i think you can to install the,you can use the to use a virtual machine
+"yes, i can use aptitude or synaptic, but it's just annoying that apt links don't work","i see. i don't have apturl or ubufox installed. i rarely let the websites crave my attention to *click,click* moot packages. :)",you can t the the,i think you can to install the package
+"i'm sorry, would you please repeat what you said?",might want to look in cache and also might want to try scalple,i m not sure what you mean,i m not to get a new to
+if the problem seems system-wide that may be the problem.,"just the some menu of some aplications. not all!! the resolution, 1200x800 is fine! but i can't read some menus of xine, for exemplo.","i , i it s not","i , i ll try it"
+dont know if possible with ide drives but you can use a usb case for sata drives,i'm using a ide/sata->usb converter,"i , i , i","i , i i have a usb drive"
+"sorry, i got disconnected, did you reply with anything?",the line you pasted is not an error,i m not sure what you re doing,"i , t have a problem with the"
+i need to get my ircd up after login,but you said you had to run it as root before,you can to the the,i you t have a problem ?
+"glitchy and odd. started weeks ago, but now the system won't boot","i had boot problems with one usb stick sometimes, changed it","i , i i can t it","i , t think you have to do that"
+k tell me if u see what i write to u,no i can't see it,"i , i it s not","i , t think you can to it"
+i'm using ext4 though,"stability, at the moment. that's about all, really.",i m not sure,"i , i ll have to do it , but i don t know what you re talking about"
+i got them,your current nick is not registered,i m not sure,i you have a ?
+short answer? because of apache2ctl.,"ah, gotcha - thanks :)","i , it s a","i , i , i"
+i am trying to install the nvidia drivers in hoary,i think one depends on the other but i'm not sure,i think it s a,what is the exact nvidia card ?
+a symbolic link,i wanna merge two links of two different directoy,i m not sure,"i , i i have a link to the"
+!envy | gunnar,: thanks i look there.,"i , i","i , i i i m t know that"
+"haha, by hash you mean --",# load 'glx' so glx doesn't load reload x and see if it still happens,"i , i m not","i , i , i"
+hey i don't appear to have this 'software center' i'm reading about. what is the app called so i can try fetching it?,are you on karmic ?,i think you can to the the,you can t the the repos
+i know. i'm just makin an example to others,"is the only driver binary that ati offers, if i use the ati binary itself it does not work",i you have to do ?,"i , you have to do a few minutes ago , i don t know what you re talking about"
+"ah, redhat is biting you on the butt","i did not even want to use that, but no other choice","i , i , i","i , i , i"
+"no, /dev/hda",couldn't tell ya then,i m not sure,"ok , i ll try it"
+that's my older post.,so type 'mount /dev/sda(the number of device) /dircectory to mount too,i m not sure,"i , you have to do a look at the"
+bash is as much a programming language as perl or python... the fact that it's usually used interactively doesn't change that,is bash script even turing complete?,"i , i ll try that","i , i ll try that"
+i have a problem with desktop effects. sometime i lose my bottom taskbar. and how do i display the full 3d cube?,to view the cube first enable it in desktop effects then do ctrl+alt+ drag the mouse or use the arrow keys,you can t the the,you can use the compiz --replace
+why would you ask a subjective question?,"how can i get my source recording working on ubuntu? it worked, but i cannot find the settings",i m not sure what you re doing,"i m not to ask , i ll try it"
+"for info, i've got a samsung 931bw 19' and a geforce 8800 gt",errors or warnings are stored in /var/log/xorg.0.log. i'd look there first for resolutions that are unsupported and the like.,"i , i , i m not sure what i m",i you have a problem with the ?
+i have it burned on a dvd,fc6 is five cd's,i you have to,i you you have a dvd dvd ?
+what's up,> i just switched to ubuntu (i was on win7 previously) and i'm having issues with several things,i m not sure,i m trying to install it on my ubuntu
+nevermind. dmesg told me :),cat /proc/cpuinfo will tell you some stuff too,i m not sure,"i , it s not a"
+i dont know :s,i bet there's a model number on it somewhere (mostly on the back or on the front),i m not sure what you mean,"ok , i ll try it"
+"i thought it was supported, only oldworld macs arent?","it used to be, but they recently dropped ppc support",i m not sure what you re doing,i think you have to do it
+so you can download torrents with it,is there a question in there? like how to torrent from the command line?,"i , i , i","i , i ll have to install the package from the repos"
+"ok then, so how do i fix this dependency problem? i thought apt-get will download dependencies automatically",well i only know so much.... sorry you could check to see if all the repositories are enabled again and hmmm...... hope someone else has an idea,you can t the the,you can t the package
+but it isn't linked into /usr/bin,what happens if you try update-alterntives... or whatever the command it?,"i , i it s not","i , i ll try it"
+that's what inclinded me to go into medicine...,"i'm not in us, don't know what k-12 means, but i'm not a college teacher. i have only undergraduated students.","i , i , i m not sure",i you t know what to do
+"warty is the distribution, 'main', 'restricted', 'universe' and 'multiverse' are repositories.",multiverse was what i was trying to find. thank you.,"i , i , i , i","i , i i i m t know it"
+priest normall sda is prefered,okay... so i screwed up... select sda instead of sda4,i you have to,"i , i , i"
+"i wan't to disable it, not to hide it",the trash is part of the os,"i , i it s not","i , you can t to it"
+does anyone know of any map software for ubuntu which looks decent like google maps? (as decent as),- eem - google maps ? :),i think you can use the,i think you can use google for that
+its a onboard gigabyte raid controler which should be 'hardware' not intel's one from the south bridge... what do you suggest ?,and lots of raid devices.. /dev/dm-5p1 and so on,i m not sure what to do,"i , i , i"
+"yeah, imm looking at the screen shots page there.","im a bit of a noob with it, but it looks like theres a lot you can do with it if you're a bit of a techy","i , i it s","i , i , i ,"
+!doesn't work frostwire,frostwire works - what's your problem?,i m not sure what you mean,"i , i i i m t know"
+what filesystem is it?..,according to disk utility it says it's freebsd,"i , i , i","i , it s a"
+cool. can you tell me? ;),you have an amd chip :) !,"i , i","i have no idea , i"
+the faq on the ubuntu site is much better,"i cant comment on that guide, i sorta went back to debain not anyways ;)","i , i , i","i , i , but i"
+!synaptics | countdown,thanks. i saw that before and ran into the problem of not being able to enable shmconfig. i'll try https://wiki.ubuntu.com/x/config/input#input%20configuration%20with%20hal instead.,i m not sure what i was,"i , i , i i have to"
+are they any better (customizable) panels that can be recommended for ubuntu ?,"i like awn, it looks just like mac osx","i , i , i m not sure","i , t think it s be a"
+hitting tail -f /var/log/xxx for every thing is .... sigh,any text editor. assuming your logs are human readable like many logs are.,i m not sure what to do,"i , i ll try that"
+yes there's nothing like defaultroot or anything say for this,what ftp server again?,you can t the the,"i , t think you have a"
+um..where is smart?,how much slower would you say that mozilla is?,i m not sure,"i , t think so , but i don t think it s a"
+"that's a filesystem setting, not a partition setting","ok, so it has nothing to do with gparted?","i , i , i , i , i","i , i , but i"
+"doyou have a bunch of drives on your desktop ? unmont them from there, and yes please swapoff all the swaps","ok, i got it, thank you! i might be back :(","i , i , i","i , i , i"
+open? you mean it's not solved?,"it is not 'solved', but there is a suggested fix that is easy",i m not sure what you re doing,"i , i , i"
+"can i block my ip, so i can download it :)",you could find an open proxy ;),"i , you , i , you can t",you can use the to the ip address
+"if that doesn't affect the process, kill -9 pid","it tells me no such process exists, but it's in the list 4 times","i , i it s not","thanks , i ll try that"
+evolution for gmail how?,gmail has enabled pop access offically,i m not sure,i have no idea what you re talking about
+"hi, ubuntu or gnome (or something) rescans my external hard drive everytime i boot the computer. this is a new an unwanted feature, can anyone advise please?",it could be tracker/beagle (or whatever you use) indexing the drive .. you could edit preferences and omit the drive/mount point,you you have to install the,you can to install the
+nm it cant be all my comps are all connected to the router,if you have a mac filter yes you have to whitelist the new mac adress,i m not sure what you re doing,what is the router ?
+command is just safemode?,"nope, when grub comes up saying loading.. press 'esc' and go to single(rescue) mode, which brings you to a command prompt without x",i think you can to install,"i don t think so , but i don t think it s a"
+"could someone can help me with yahoo webpages not working.... (both konqueror, and firefox).",maybe you need flash?,what is the problem ?,i think you can to use the
+yes but i am at /,and can ud cd to another directory?,i you have to do with the,"ok , i ll try that"
+could you elaborate on that?,"z340 tell u all about that, read up",i m not sure what you mean,"i have no idea , i"
+you have a firewall up?,glad to see you. what's you mean?,"i , i , i","no , i have a router"
+what am i doing wrong?,trying to install it on 10.04 ?,you you have to,what s the error message ?
+i have no idea,"working on it, it will take a few minutes to backtrack",i m not,"i , i ll have to go to the"
+yeah i think that's a bug it does that to me but wireless still is on,internet still won't work,i you have to do with the,i you have a wireless card ?
+what's your graphic card?,pacobcn : asus v7700 deluxe / gpu : geforce 2 gts,"i , i , i",i have a geforce geforce 7300 gs
+oh! thanks! that's the one. :),i'd just dd if=/dev/cdrom of=my.iso ; then right click it in the file manager and write to disk,"i , i , i",i think you can find the
+first of all apt is definately the best package management tool,plenty of reasons for what?,"i , i , i","i , i , but i"
+"i forgot wich file to modify but it is just change a 'yes' for a 'no', ask here if somebody can help you disable hibernation","don't give up, i still need someone to solve it for me","i , i it s","i , i ll try to ask"
+"ah interesting, thanks :)","np, maybe you'll find that info useful sometime. :-)","i , i",i m not sure if you can find it in the
+the laptop is an acer aspire 5741g.,the doc says how you can use the packages on the live cd. i suggest you use a wired connection and the driver will be offered to you,i i have to do with the,"i , i , i"
+a better screenshot app comes with kubuntu -- ksnapshot,"yeah, i know :)",i have no idea what i was looking for,"i , i ll have to do it"
+add user to the fstab options,okay i will do that then.. thanks,i i m not sure,"i , i , i"
+perhaps you have gaim or something set to use the 'system bell'?,"well that is what i thought too, at first, but i cannot find any programs making events","i , i , i","i , i i have to"
+nice! thanks guys,just remove gdm and start x only when needed,i is a good idea,i you t think it s a good idea
+"nothing, the command line appears",so it has set the permissions?,sudo apt-get install build-essential,i you t have a gui ?
+firefox slow when enabling compiz-fusion,"same here, haven't found any useful info, still early for that driver though",i m not,you can t the to the
+that's what i would like to know too,"i was sure it was working with the version of rhythmbox under warty, but i may be mistaken.",i m not sure what you mean,"well , i m t know what you re talking about"
+"man, you were just one second faster :)",i think blazingtruth would just need 48894010 in that,"i , i i m",i i have to do that ?
+"hmm. quitting firefox doesn't bring up the menu to ask me if i'd like to save my session or just quit. instead, it directly exits the program.",if you chose quit for the file menu it will ask you,"i , i , i","you can t the to the the file , you can use the to the the file"
+ah okay thanks i'll check their man pages in a bit and see,never used a bt mouse/keyboard so i cant help. you may want to check teh forums see if others have same issue,i m not sure what you re doing,you can t to it in the
+how can we realize that which linux flavour we are using from the terminal????,"lsb_release -a, uname -r",i think you can to the the,i think you can do that
+won't the monitor be restricted by the laptops display then ?,"i have another monitor, on which it is not a problem. that's an ol' school crt, this is an lcd",i m not sure what it is,"i , i , i"
+how do i use nautilus?,not sure exactly bec i use kubuntu,you can to,you can use the to install the
+unless that user is one you added after the installation and is not in the admin group,ty for ur help.. have finally control of this system like i like it :p,"i , i it s not","i , i ll try that"
+have you inspected your /etc/resolv.conf to confirm that suspicion?,most certainly not :d. i will...what is /etc/resolv.conf <-- linux n00b,"i , i , i m not sure","no , i have no idea"
+ohhh thanks pici,'ipconfig' is a windows command. 'ifconfig' is the linux equiv.,i is a,"i m not sure , but i"
+what do i have to do to get more than 5 fps from tuxracer ?,what's your graphic card?,you can t the the,you can use the to install the
+sudo apt-get install linux-backports-modules-wireless-lucid-generic,lol should i use 64bit lol cause im using 32bit and i have 6 gigs of ram,i m not sure,"i , i ll try that"
+"i just dont know how to continue from there, maybe you could give me a hint...",how long did you wait to see if it booted to desktop,"i , i the problem with the",i you t have a clue how to do that
+- however i could ping from the router itself?,whats the ip assigned to your desktop? correct address range the router supposed to dole out? whats the route -ran result?,i have to install the,"i , ping the ip address , and you can ping the router , you can ping the router"
+ok. forget it and try with just synaptic,but now the update manager says the same thing,i m not sure what you mean,"i , i ll try it"
+isnt samba installed as the standard package?,"maybe, i'm not sure for this version.","i , i , i","i , not sure , but i"
+"i did, and it says 'no such file or directory'",either you mistyped or the directory doesn't exist,what do you mean ?,you need to install the to the
+"looks like writing to your dvd failed pretty soon, i suggest you try with a 2x speed",sure lets give it ahirl,"i , i , i","i have a dvd ,"
+didn't work,"first of all, did you restart the ftp server (i need to ask)",i,what you you you need to do ?
+what about rsync?,got it. asked is it something like rsync. never mind. l,i m not sure,"i , t use the , but i"
+"i am dubious as to that, seeing as how this is a hardware-specific issue and issuing general fixes for quirky hardware is a little bit of a no-no",but it was working fine in gusty upgrade to hardy not install hardy fresh,"i , i ll try that","i , i , i"
+"you can have a root password if you want, it just isnt necessary",and not recommended in here,i i have to do that,"i , i have a root password"
+have you tried a v4l viewing app?,would a restart help? does ubuntu attempt to autodetect usb devices and load the right modules if present?,i m not sure what i was,"i have no idea , i"
+~/ is just a shorthand for /home/user/,"yeah, there's nothing named .banshee in my home directory.","i , i , i","i , i , i"
+did that help?,"worked, but can you tell me more about that sh command?",i m not sure,"i , t know , i"
+now do the second one,irad@irad:~$ gpg --export --armor dd4d5088 | sudo apt-key add -,"i , i","i , i ll try that"
+hmm. what do you mean when it stops? are results not displayed?,"is i search for 't' for example it should give me a least terminal, but i've got nothing at all",i m not sure what you re talking about,"i , it s not the same"
+is there a chance that my new .bashrc (i got it from another place) messed that up?,open ~/.bashrc with a text editor & comment out the bash() function - you should open a new terminal & it will then work,you you to the the,you can t the the package manager
+iiicyg mkay. thanks a lot guys! i'll come back here if i run into problems.,come back when your on ubuntu,"i , you you have to do ?",you can t to it
+cool. thanks for the advice,"ok, you're welcome and good luck","i , i","i m not sure , but i"
+"in my kernel line, i see 'quiet', does that suppress some boot up info? what does that do?",it makes the kernel not spew out tons of debug text as it loads,you can t the the,you can t the the kernel
+"probably so, almost everything works with ubuntu","okay, well i just want to make sure i'll have midi control in ubuntu studio if i buy one of the cables",i m not sure what i was,"i , i , i"
+how do i get out of the boot: prompt to be able to use lspci,"boot the cd and check the startup choices. one is something like 'safe graphics mode', and another should say something about a command line boot.",i think you can to the the,you can use the to do it
+"system tray? anyway, you can move icons by right-clicking and selecting move, or add applets by selecting 'add to panel'","i added a notification area, but they dont use it","i , i it s not",i i have to add the to panel
+how is that supposed to fix anything? i don't want to run it and risk borking dpkg as well,it wont install anything without you saying yes,i don t think you can use the,"i , t think you can t it"
+"there are never major-updates within a ubuntu-release, just sec-updates (and ff8 is not stable bzw)",yeah i've had a few issues with ff8 on windows. i'm sticking with chrome for now,"i , i , but i don t know what to do","i , i ll have to go to the"
+i will look,http://www.techsupportforum.com/alternative-computing/linux-support/273408-ubuntu-upper-taskbar-won-t-expand.html apparently you are not alone,i m not sure,i you t think it s a
+it didnt hiss under windows,windows stresses your hardware so much that the noise drowns out any other noises i'd bet ;),i you have to do ?,what you have to do ?
+dist-upgrae or upgrade?,-d when it was rc,i m not sure,"i , t think i have to upgrade to 8.10"
+ok.. all old kernel entries still on list. should i just manually edit /boot/grub/grub.cfv?,"no, one drive only in the box ?",you can t the the,you can t to install the
+how do you restart x without zapping it?,either that way or log out theres also a command for it but i cant remember it off hand,you can to the the,you can t the gdm login screen
+okay i'll try and reconfigure again.,is this after installing video drivers?,i you t have to,you can t the the command line
+where can i download it?,it's just bitstream vera sans,you you have to,you can use the to install the
+no what is that?,omg it is awesome leo kevin patrick and a few others got on skype and did a radio sho,i m not sure,i you t know what you re asking.
+or how you spell it..,dependencies* - sudo aptitude remove packagename,i have to,you can t the to the
+how do i give root access to a user? will root:x:0:me work?,you can add a user to the admin group to give them sudo access: adduser username admin,you can to the the,"sudo su , sudo -i , then sudo -i"
+makes sure they're not belgian beers. you'll be seeing two screens regardless.,i feel that this will turn into a beer discussion.,i m not sure what i was,"i , i , i"
+a little help here? anyone? this channel was highly recommended :),just ask your question good buddy,"i , i think it s a",you can ask in #ubuntu-ops
+anyone know if you can install dot net in wine somenow? ive tried but have gotten errors . thanks,"you might want to check out mono, a project that is working on porting .net to *nix","i , t know , but i m t know",i don t think you can try to install wine
+is it possible to stop and restart my x session through ssh pls?,i think most people use the init script like sudo /etc/init.d/gdm restart,i you you to the the file and then the,you can use ssh -x
+guide? just create something like myscript.py where you put the code,"ok, and then?","i , i , i","i , i i just want to know how to do it"
+:) kewl :) those books are ok but lol i know what you mean i rather editing my setup in cli exp cos i usealy use headless servers :),"yeah, ssh all the way ;-)","i , i , i , i",you can t to it in the
+yes but that is not good practice for security reasons,id like to do it anyway,"i , i the , i","i , i , i"
+not azureus sorry ..... limewire,try 52525 for azureus its faster,i m not sure,i don t think i can get it to work
+is automatix already safe to use?,no. it works for most people. that doesn't mean it's safe though,"i , the same thing",i think it s a
+i think ive got a virus,go to the doctor and stopping touching it....,"i , i","i , t think you can have to"
+"if it's in /root, yes. if it's in your own user folder, don't need the sudo (and don't forget the _ in authorized_keys :)",i got lazy about the _ but yeah i see what yo umean,"i , i ll try that","i , i ll try that"
+well that worked well,i speak english i was just trying to help findhis language ...,i m not sure what i was,"i , i you have to do with the ?"
+"the problem is that the computer can only move the cursor after i quit the game, i would be happy if ctrl+alt+backspace worked","and you're sure ctrl+alt+bksp is not disabled, right?","i , i it s a","i , i , i"
+wiki/installwithfloppieshowto/view?searchterm=boot%20floppy,a friend made the boot cd for me so i have no clue what is on it,do you have ?,"i , t think you have to do it"
+i looked at the how to in the ubuntu forum :/,i asked you if you had the time set right alrady ;p,i think it s a,what do you mean ?
+i believe you can reference the location of your scripts with /etc/crontab using @reboot <user or root> /home/user/my/script/location.sh,the things you want started as user is best done via system -> preferences -> startup applications,"i i have to do that , but i m not sure what it is","i , i t know how to do that"
+nah? it won't break it?,handbreak is not that great,i m not sure what you re,"i , it s not a"
+have you tried unmounting via superuser?,sorry no i haven't. i don't know how,i m not sure what you mean,"i have no idea , i"
+"yes it does, but dhcp set up is not working, so i was trying to put static ip and kernel panics",sudo ndiswrapper -m and reboot to see if u still have a kernel panic afterwards..,"i , you you have to do with the",you can t the the ip address
+are you using unity?,"no, i am using the classic desktop",i m not sure,i m not sure i m t know
+"well oddly via putty the display is fine, its just awry when i run screen and then run the app",can you get to a tty and kill lynx?,"i , you you have to do with the","i , t think you can have to"
+use alsamixer or the sound applet in system>prefs to see if anything is muted,oh man... sorry bout that. you were right. for some stupid reason my master was muted... really sorry to keep you busy with this kid's stuff..,"i , i it s not","i have no sound sound , i"
+ps ; got the fonts you mentioned too,"not idea, i use msttcorefonts for my whole desktop","i , i , i","i , i ll try it"
+google image search,the folder location of that file.. i'm gonna change it to something i want.. (the ubuntu launcher icon),i m not,i i have to install the
+it's not very practical to have 2 versions of gcc on the system when you only use one of them!,try sudo updatedb then find the path to gcc 3.4,"i , i it s","i , i i have to install it"
+debian doesnt have foswiki yet?,not sure.. i'll check in a few.. work emergency to deal with right now,i think it s,"i , t think i have to install it"
+i'm not sure whether sound led started acting strange after i install the package,let me rephrase: sounds like a possible culprit,"i , i it s not",i have a problem with the sound card
+why not just use nvidia-config or whatever its called to proerly configure your xorg.conf foolsrun,it doesn't. it doesn't detect my monitor about 75% of the time,i i m not sure what i was looking for,i i ll try that
+has anyone here managed to share files from windows to ubuntu? i get an error with konqueror - http://paste.ubuntu-nl.org/13619,"try with nautilus, or ask in #kubuntu",i m not sure what you re doing,what s the problem ?
+then a text document should open,"ok letme try, please be patience i am new in this",i have to use the,"i , i ll try that"
+"creationist, just use your windows disk to boot with and let it take over your computer again.",i'd have to reinstall windows then... i don't want to do that. just use gparted to delete the linux partitions and add them to windows again.,"i , i , but i i m not sure how to do it","i , i ll try that"
+but how do you start it? i mean i only see freedos at boot,which model do you have?,you can t the the,you can t boot the boot menu
+i've error when i try to update the apt sources...,check the ubuntu backports forums,i you have to do with the ?,you you have to install the ?
+"just run the update manager, it'll take care of it for you",i did that but got an error. i will run it again so i can screenshot the error (since i can't copy-paste it).,"i , i , but i m not sure what it is",i i ll try that
+general question... how's ubuntu for gaming these days?,linux games run just fine of course ;),i think it s a,i think you s a good
+"cool, tnx anyways",i can send you a copy of my xorg if you'd like?,i m not sure,you need to install the codecs
+"also, some of my installed php apps (like smf) require chmod 666/777 on certain directories/files",probably because those files have the world-readable bit set. chmod o-r yourfile.,"i , i , i , i m not sure what it is",what is the problem ?
+is there a way to change the shutdown command so it doesn't have to be a sudo command?,"yes, but is that really a smart thing to do?","you can t the the file , you can t the the",sudo apt-get install sudo apt-get install sudo apt-get install sudo apt-get install sudo apt-get install sudo apt-get install sudo apt-get install sudo apt-get install sudo apt-get install sudo apt-get install
+ahh ok. never dealed with a hidden network...,"hehe, ok.....thanks anyway....maybe i'll find something to read on it....",i have a look at the,"i , i i just want to know how to do it"
+running ubuntu64 on virtual box btw,i noticed your procedure stops at ldconfig... etc... mine stops exactly after that core.py:430 error,i have to install it,i have a look at the
+do you know what vrefresh your monitor will tolerate?,"ussualy i was setting this with dpkg-reconf xserver-xorg, but now that dont have resolution options :/ sry i dont know, it is regular 19' crt",i m not sure what it is,i have a idea how to get it to
+no i need to get apt working before that is even possable.,ok..well what if i add a cdrom to my sources.list via synaptic and show you the entry from my sources.list?,i you have to do that ?,"ok , i ll try it"
+is there any reason to use remote desktop when you can tunnel x through ssh?,x tunneling doesn't show the whole desktop just one program,i you have to use the,"i , ssh server server"
+new in 7.04,"no, there are some in the repos if you need to scan stuff ofr your windows firends",i m not,"i , t think it s not"
+you think i should just reinstall the os?,that's a bit extreme. does an apt-get update complete without error?,i m not sure what you re doing,"i , i , i"
+i couldn't even find a default panel widget that would monitor them,isn't there a panel widget called 'system monitor'?,i have no idea what i was looking for.,i think you can to it
+"i just installed fglrx for my ati and now my resolution is weird, can anyone help","yes, get an nvidia card",what do you mean ?,what s the problem ?
+"intel, is that too plain description. ? do you need more detail",it's not very helpful ;),"i , i , i","i , i , i , i"
+cannot join #bsd (channel is invite only). what to do? i am registered.,"again, #freenode is a better place to ask then here",i think you can t,you can use the channel channel
+yes u should,"wouldn't like to bother, but the channel's topic lead me here",i m not sure,"i , i , i , i"
+try this: hmm.. this isn't windows... doh i just lost everyone of my possible solution trees right there.,"well i pulled this thing from my ps2, which we used to use it to have the ps2 connect to our network.","i , i , but i don t know how to do","i , i ll try that"
+mine sometimes goes wonky and i have to push the buttons on and off a few times and that goes away,mine doesn't go away.,i m not sure what you mean,"i , i , i"
+"ok, i will tro on other channel, thx","it won't change anything, it will still be broke",i m not sure,you can t the the channel
+turtle_ i was setting compiz and enabled window blur and page is black!! i wanna remove compiz setting,"login without the livecd, and delete the folder using either terminal, or nautilus.","i , i , i",i think you can t to use the
+thanks one :),sudo apt-get install sun-java5-jre sun-java5-plugins,"i , it s",i m not sure what you re welcome
+no output?,i cant type wine in terminal without my computer freezing,i m not sure,what is the output of: lsb_release -sc
+"wow, nobody knows the answer.",you mean in the console itself?,i is the best way to do,"i m not sure , but i don t know what you re talking about"
+!hardy | julian_,i know what hardy is i am asking why they use an older kernel,i m not sure,"i , i i m not to"
+way way back in my family we were called siedtler,so the web page would not help...,"i , i , i",i you t have a problem
+"you asked, tell me when it opens","sorry mistaken id, >> was for zacktu","i , i i m not sure what it is","i , i , it s not"
+"this is drifting out of my circle of confidence, i'm going to have to defer to wiser folk than myself though",no problem thanks so much for your help :),"i , you , i","i , you have to do that"
+on the download pages of the ftp server - there should be a file with the md5sums,"zykotick9, guntbert thanks for your help","i , i , i",i think i can find it
+hello !!! how can i boot drivers in my loader.conf ?,the loader.conf isnt for booting drivers.,you can to the the,you need to install the drivers
+"yes, security.ubuntu.com appears to be down",yeah... is there a downtime annoucement?,"i , i","i , i , i"
+and gentoo boys are fantastically intense about their documentation.,thanks for the tip ill keep that in mind,"i , t know","i , i ll have a look"
+!tell ketetha_ about es,thanks i dont speak spanish that well i'll stickto here,i m not sure what i was,"i , i , i"
+so is the high cpu usage constant even if the desktop is left 100% still with no mouse pointer moving?,usually sits at about 15% and when i drag windows accross the screen it can go to 99%,i is a the same,"yes , but it s not a"
+"once nobody is left in the admin group, there's no more sudo access allowed",that's why there's rescue mode,"i , i it s not","i , i , i"
+thrash? or trash??,"if you delete a file on a usb memory stick for example, it will be stored on a thrash folder on that usb stick not on the pc",you you have to use the,"i , t think so , but i don t think it s a"
+but if i would want to get to grub menu again? i just type sudo grub-install,thats pretty much correct yes.,"i , i , i",you can t to install grub
+with powertop :-),what command to use in powertop?,i have to,"i , but i don t know what to do"
+have anything else up your sleve?,can you reboot the computer? and watch what happens as it boots. watch for the last error message?,i have to use the,"i , i , i"
+to get around 72mins limit,"i don't think something that would work out of the browser would work, but i assume you have good intentions so http://www.megavideo9.com/","i , i","i , t think you can have to"
+"you're welcome and it's a bad idea to mix firewalls, use only one at a time",yeah i did not realize i was doing that .. but even just mixing frontends would be inadvisable,"i , i , i , i","i , i ll try it"
+those are the fonts included with ubuntu ... you will want msttcorefonts if you want some normalcy,thanks for the tip. where would i find access to those fonts?,"i , i i m not sure what i was","i , i ll try that"
+i like this 2nd reply better...,"my machine doesnt shutdown or reboot, i have to pull the power plug to turn it off",i m not sure what you mean,you you have to do that ?
+"ok, so if it's the second drive i need 1,1",that would be 2nd drive the 2nd partition,"i , i it s a ?","i , it s not the drive"
+so...is there a terminal command that gets a passed out roomate to get off your pack of cigarettes?,sudo chair. i recommend the -face parameter,"i you have to the the file , you can t it","i , t think you can to do that"
+"lam: it's new in edgys version of konqueror, presumambly, i am not sure how to disable it",ok thanks. i'll ask in +1 then,"i , you are you trying to do ?",i you t know what you re talking about ?
+"thanks, i'll be back to try that in a bit, going to restart after running update and those commands",only needed if a new kernel was installed,"i , you you can t",i you you have to install the
+"matlab is in my homedir ya, and yeah i have a wrapper/script to execute matlab -_-",make it chdir to the matlab location,"i , you are using",what you have to do ?
+nobody here can share some info on hibernate?,"why don't you ask the question, i can share lots of information, none of it maybe useful to you",i think it s a,i have a same problem
+"installing the package now. do i want sdf, or sdf1?","sdf, smartctl doesn't operate on partitions","i you , but it s not",you can use synaptic and search for mpeg
+"what i am wondering is, where you will get the older version from... i'm thinking i might be wrong about apt-get. you might have to use aptitude",how can i do the same with aptitude,"i , i the command line",i think you can to the the
+this is getting pretty hectic,bum i only saw the lat part of your message about puting in the ip address and then it was gone off the screen,i m not sure,"i , i , i"
+i get thae same error with limewire,look what soundray said.. :),you you have ?,you can t the the error
+i dont run games full res in windows anyway,"thought i would be able to pull of maxed out anti alias with the 8800gtx, but no, it snailed on through.","i , i it s a","well , you can use the"
+how do you know it will update ?,what's the problem then,"i , i , i",you can t the the package
+i thought that was just me.. mine on occassion lands up top lef,"yeah, it is driving me crazy","i , you you have to","i , i , but i"
+i can't seem to get it working,in your bios seting...make sure you are not trying to boot to a usb drive that isn't there,i you have to do with the,you can t the the ?
+how set dns on my internet connection?,you would want to edit /etc/network/interfaces and specify nameserver there iirc,i think it s a,"i , t have a router"
+is that module blacklisted? ath5k?,check the files in /etc/modprobe.d,i m not sure what you re doing,"i , not sure , but i don t know what you mean"
+how's flash on x64 at this point?,as bad as in 32 bits but not worse ;),i think it s a,"i , i , i"
+still reading up on yours,awesome making a sandwhich :-p,"i , i it s",you can use the to the
+merry xmas!,"meh, save it for the christians lol",i m not sure,"i , i , i"
+why the use of the keyword 'export'?,"when you run a shell script, the variables stay in the executing environment unless you export them to the calling shell.",i m not sure what i was,i m not to use the
+"i haven't touched them since the 8th grade, when ubuntu had problems with intel integrated video cards.",you would have to create a custom modline. is a bit of a pain.,"i , i i m not sure what i was looking for","i have no idea , i have a lot of issues with the"
+ok.. why i said is... my card is nvidia.. when installing hardy.. i only works in 800x600 mode..,"thanks for chat, going to bale now.","i , t know , but i don t know what to do","i you t know , i don t know what you have to do"
+thats telling me how to install?,why uninstall? just install over the previous setup,you can t,you can install the package from the
+fine if you don't want sound,i still get sound. i didn't remove alsa,i i m t know,"i have no idea , i"
+you shoudn't pass argument to apt-get update,i dont pass arguments to it,"i , i it s not",i i ll try that
+how do login to system and how do login with root,log in with the username you gave during install. use sudo for admin tasks,i think it s a,sudo chown -r root:root sudo chmod +x
+can anyone help me set up ati and fglrx dual monitors?,i guess xinerama does the dual monitor work. search on wiki.ubuntu.com,i think you can to install,i have no idea what you have
+"hope u find what your lookin for, his site has all kinds of stuff :)","i found what i wanted, its a policykit problem, that why my distro wasn't automounting, i didnt have the right rule","i , i , i , i",i i ll try that
+amorphous: perhaps `uname -a`?,hmmm.. but tht says 'linux juno 2.6.24-16-generic #1 smp thu apr 10 12:47:45 utc 2008 x86_64 gnu/linux,i m not sure,"i , i , i"
+get him to reboot and look in the bios ;),then i'd be able to work out what x's error is (assuming it is x with the problem),i i have to do with the,i i ll try that
+"it might be accurate, even","well, if your controller dies, you're *stuffed*","i , i it s","i , i ll have to do it"
+how much swap disk space should i allocate on installation?,"as much as your ram, to be able to hibernate.",i you have to install the,you can a swap partition
+does anyone here have any experiance setting up twinview?,look in here there might be something http://ubuntuguide.org/wiki/ubuntu:feisty,i think it s a,i have no idea what you mean
+tray applet is gone. and i cannot see it in +add to panel menu. what should i do?,it's called 'notification area',you can use the to the the,you can t the notification area
+how cani install a driver from windowze into linux,"you can't to the best of my knowledge, apart from wifi drivers",i think it s a,i think it s a
+why you cant?,i can't remember somthing about java virus i think,i m not sure,i m not to get a new to
+"fujitsu, its joycetick, its saying my username is in use",ask somebody else about your problem.,"i , i , i",i you have a gui ?
+"gotcha, so i guess what needs to happen is geany needs to open up terminal and access the server itself?","right, i assume the server has an sshd?",i you have to,"i , you can to the server"
+current version is 1.4.0,"some stuff has been ported, other stuff hasn't.",i think it s,"i , i , but i"
+"if so i think you'll be okay as long as the modules are loaded, which they should be","yes, it waits for you to sync the wiimote and then makes it the mouse","i , i it s not a","i , i i i just have to do it"
+9 beta 2?,ummm...not quite sure....i've downloaded the newest and replaced libflashplayer.so,i have to,"no , i don t have a problem"
+what cpu and how much ram; let it go a bit longer,i have installed ubuntu many times on this computer with no problems,i is a a good idea,i think you can have a lot of ram
+"tomcat_, raedon 7500","you need fglrx-control, you can select the multisceen mode with it","i , i","i , i , i"
+"yes, what i ment by that is that i'm accustomed to screencasting, but years ago, and most software then used their own odd propietary codecs","awn is one, theres also simdock if yuo dont use compiz",i have no idea what i was,"i , i ll have to go to the"
+i've unzipped them.,then use command 'sudo cp filename.ttf /path/to/truetypefonts/,i m not sure what i was,"i , i , i"
+didnt you tell me i aimed the bootloader at the wrong spot on initial install?,the easiest way is to use an alternate cd and use recovery menu option,you can t the the,you can to install the
+seems a lot of packages depend on this new libc6..,are you running hoary or breezy?,"i , you you have to do with the","i , i have a idea of what you want to do"
+whats best way to get flash 9 player in ubuntu?,download it directly from macromedia,i think you can use the,i think you can use flash player
+does anyone know how the lovely ubuntu's screen-protection animations are produced? using java or opengl?,the screensavers? those are opengl.,i think it s a,you can install it in the
+"rather than create a proper pairing with bluetooth subsystem, it will only talk with a device which is visible/pairing mode","i understand, but i'll just try it my way first, but thanks a lot","i , i i , i i m not sure what i was looking for","i , i , i have a problem with the"
+basically my point is that illegal software benefits the monopolies/very large players,http://news.zdnet.com/2100-3513_22-5419179.html ??? on slashdot... expensive hardware causes piracy.,i have no idea what i was,"i , i ll try that"
+how can i instalk kscope on ubuntu?....could not find any direct info from google....,or in the shell apt-cache search <whateverterm>,i think you can to,you can t the it in the
+is there a guru around who has expierence in fixing kernels,did u try threatening the kernel with a knife?,i think it s,"i , t think you can have to"
+have you changed your sources and done a apt-get update first?,"no, i was under the impression that 'update-manager --dist-upgrade' would update the sources for you.","i , i it s not","i have installed the , but i"
+!tab | myusernam,are you admin or how did you do that,i m not sure,"i , i , i"
+just typein terminal md5sums isofilename,that's md5sum not md5sums,"i , i","i , i , i"
+anyone feel like helping me with a proftpd server? it seems to hang after a user types in the username and login,you need to have a look at active ftp though nat (google gives plenty of examples). or tells your users to use passive ftp connexions.,what do you mean ?,i don t think you can
+"do you have a question, or were you planning on rambling without end?",and since the reboot my laptop freeze few minutes after booting,i m not sure what i was looking for,"i have no idea , i"
+this is being discussed in debian-desktop mailing list. it's work in progress. nothing to do with suse or any other distro,thats kinda my point :/,"i , i the","i , i , i"
+::: i guess i'll have to work with 11.10 until a fix is found,i noticed that the graphics on 12.04 don't seem to need the proprietary drivers,you can t the the,i you t think it s a
+how do i identify which partition id i need to add so i can choose to boot from it from grub?,"i think the first one is 0 , second is 2, etc from the start of the disk",you you to install the,you can to install the grub menu
+sudo fdisk -l,"i see that ntfs partition is /dev/sda2. how can i convert it to this type: (hd0,1)",i,"i , i ll try that"
+did you manage tohave a look at my audio problem?,"no, i miss everything not addressed directly to me at the beginning of the link",i m not sure what you mean,"i , t think it s a"
+im going to try it real quick,says nettimne you plug it in it should start working,i you have to install the,"i , i ll try it"
+nevermind.. that's not what i need,"you should know that i am a complete newbe, so be gentle with your answers :d",i m not sure what you mean,you can t the the file
+i have copied the content of my dvd. how do i play it in my hd?,just play it from the dvd. you could possible just point mplayer to the files. that may work: 'mplayer -zoom /path/to/the/copy',you can t the the,you can use the to do the
+if your talking abought wireless you may need to usew ndiswrapper,"i'm trying to use my ethernet card. i just upgraded to kde 4.3 and the 'upgrade' broke not only kde, but also my networking.","i , i i m not sure what i was",i have no idea what i have
+cifs (which is part of samba :)),and why doesnt let me browser a ntfs partition mounted on ubuntu ... ? i can browser my pulbic ubuntu directory from vista ...,"i , i it s","i , i , i"
+its videocard related,you could also try disabling the bootsplash (points to what erusul said),i m not sure,"i , i , i"
+does those support ipv6?,fresco emulates a full cisco router,i m not sure,"i , i , i"
+guys how can i get flash to detect and use my webcam?,"you first must make sure your webcam works under linux, meaning: is there a driver installed for it? and then flash should easily just detect it",you can use the,"you can use the , or you"
+it is not showing in places>network>windows network? tried places>connect to server ?,"it's not showing in windows network, no","i , you you can to the the","yes , i can t connect to server"
+but i cannot run ispci,"it might be even better if you ran lspci -vv, which will produce more verbose output",i m not sure what you re doing,you can t to it in the
+haven't tried anything yet. its in a windows environment. is ddrescue on an ubuntu live cd or ultimate boot cd? thanks for helping,i don't think ubuntu comes with it. you will have to install it,"i , i the cd , and i can t it","i , i , but i"
+"yea, looks like dmesg posted some relevant stuff, ill pastie ir","you ran dmesg just after plugging the device in, right?","i , i it s not","i , t think you have a problem with the , but it s not a , but it s not a"
+"hey all, anyone know other workspace switching hot-keys beyond ctrl-alt-<arrow> ?",iirc/guessing but the numbers also work right? e.g. ctrl-alt-1,i think you can to install the,you can use the to
+"because if linux does not have it, the website would look wrong","understood, i would recommend...nimbus sans","i , i , i m not sure what i was looking for","i , i ll try it"
+anyone have the same problem in gparted?,i've always had problems when i used gparted.. don't use that crappy shit.. use fdisk,i think it s a,"i , t have a problem"
+"i have no clue about ati cards... but if you post your xorg.conf, logfiles and error outputs, i'd take a look at it.","i dont know where the logs are located, but i have my error message on ubuntuforums and i can post my xorg.conf","i , i ll try that","i , i ll try it"
+what driver does lshw give the wireless network,i think i was reading this wrong network:0 description wireless interface does not say disabled network:1 say disabled,i can t it to the,"i have no idea , i"
+"just so you know, there's a specific #netfilter channel",yes i know. i've posted the same message on #netfilter channel. no answer. so i'm trying this one because it's a much more active one.,"i , i it s not","i , i i m t know how to get it to"
+use a different repositoy,where can i find one? :| i switched like 3 repositories alreay :d,"i , i","i i have a , but i"
+achha ok..i'm goin out right now...will come back and check this player out,"buggy and crashy and horrible. the general feeling is 'if it work's on deadchip's computer, it works on everyones!'","i , i , i","i have a installed , but i have a lot of stuff"
+which package contains the gdk2.3 lib?,you can ask packages.ubuntu.com any time,i you have to use the,"i , not sure ,"
+use tab button it gives u all sda devices present and use' df -h' to see wich one is connected so one that is not listed is the bb,i see five sda number in my system n when i type 'df -h' it's only two device that active. first is my partition second is my system,"i , i ll try that","i , i i i"
+thanks. so i'll need to add a source with oracle/suns and uninstall openjdk if i want to head off those issues?,add the partner repository (see the instructions ubottu's about to give you) and look into the sun-java6-* packages,you can t the the,you can use synaptic to install the package
+what app is in complain mode?,that pastebin i pasted ( http://pastebin.ubuntu.com/283326/ ) shows that /usr/sbin/ntpd is in complain mode. that is the network time sync service right?,i m not sure what you mean,"i , t know , but i don t know what to do"
+okay i hope it doesnt mess anything up,guess the new firlware still isnt in the kernel,i you have to do with the,"i , t think you have to do it"
+what format are the app icons in?,png most of the time,i think it s a,"i , t know , but i"
+"hey guys, animated gif editor for linux. any?",did you try gimp?,i think you can t,you can use the to
+do u mean local or remote brute force?,"they would require first the list of users, crack each user, but they still don't know which ones are in sudoers",i don t think it s,"i , i have a , but i m not sure"
+anybody else have that problem?,is it physically broken maybe?,i m not sure,"i have no idea , i"
+a named pipe (fifo) is kinda file,"ok, thanks, i'll try that",i m not sure,i think it s a
+as i've said the other one is in service as it has failed too and i'm expecting another one in one week...,"yes, but don't rely on it and don't get angry if it's slow as hell and if you're machine freezes","i you have to , but you can t the the","i , i ll try it"
+it looks like it uses the file /usr/share/x11/xkb/rules/evdev.lst,i think i'll add it there and try,i i have to do that,"i , t think it is a"
+i am trying to sftp into a web server using filezilla,sftp will only work if the server allows ssh,i think you can t the the,"i you t know ,"
+"don't remember, how do i fetch that info?","if you no longer need sendmail, you can remove it",you you have to,you can t the the command line
+any first takes on 11.04?,a lot of things that did not work for me in 10.10 now work... like i can use docky with non-compositing desktops,i think it s a,"i , i , i"
+until the fix package is ready,"btw when the fix is ready, the packages from the official repo should update the installed-by-hand",i is a good idea,"i , i , i"
+"otherwise you can perhaps open the grub-console, link to your real /boot/ folder und startup from there... then repair grub in ubuntu",how can i strip grub off of sda6,"i , i i can t it","i , i i i"
+ugh firefox wont go to packages.ubuntu.com,then fix that problem first and then fix your other problem,i m not sure,what do you mean ?
+yeah windows is exe,"wine nameofprogram.exe, in terminal",i is a good idea,"i , i , i"
+it's better to resize the partition manually using gparted,"always, sure, thank","i , i the same thing","i , i ll have to do it"
+iptables logs? /var/log/syslog ?,"thanks, i'll have a look. it's a brand new domain that i added. none of the other domains on this server have this problem",you can use the,"no , i have a , but i m not sure"
+it's complaint is this: http://pastebin.com/397301,manually respawn :) linux pwns :d,"i , i","i , i , i"
+"also , you can only have 4 primary partitions on any hdd, you might have to make new ones as logical",this would be the 3rd partition (not including the swap),"i , i , i , i","i , i ll have to do that"
+hmm tell me more please,"i wouldnt know without digging back into the zenoss docs, best to have a looksie yourself",you can t the,"i , t think you have to use the , but i m not sure if you have a"
+and not an os update - just started package updates (been on 9.10 since it came out and nx was working),do you have a custom nvidia driver install?,i m not sure what you re doing,"i , i , i"
+"hi, how do i add myself to a group in the command line?",: dont forget to type newgrp <group name> after you have been added to it,sudo apt-get install sudo,you you the user group
+"shall i email you the pdf that cups-pdf just produced that isn't copyable? trust me, i've got it open on another desktop...",but not because i couldn't copy it.,i have no idea what you re doing,i you have a ?
+or should i go with warty?,"unless you care to downgrade your distro, i'd stick with hoary",i m not sure,i don t think you can
+linux computer = freedom!,what do i call it?,i m not sure,"i , t think you can have to do a lot of"
+i guess not,you could file a wishlist bug if you feel it's important,i m not sure what it is,"i , t think it s a"
+installing a recent source package should get you the file.,i've installed the linux-source package and i've extracted it in /usr/local but i'm not sure i can use it inside my c projects,i m not sure,i i ll have to install it
+"i have installed ubuntu 9, when i make a call on skype i can here other person voice but he cant here me what should i do",turn your microphone on or unmute it,you can t the the,i you t ask to ask
+i really would just like to know how to get packagem manger to recognize the mounted iso as the live cd,extract these to /lib/firmware http://jordanu.dyndns.org/b43-firmware-lucid.tar.gz http://jordanu.dyndns.org/b43legacy-firmware-lucid.tar.gz,i think you can to install the,you can to mount the iso file
+actually.. it isn't. k3b said sucessful burn with no errors :s thats odd,try unetbootin if you want to save some cd's,"i , i it s","i , i , i"
+"its a remote drive, 'umount'has a relative sense here",no chance to hold it for a while so u can mount it ? no suggestions then :(,"i , i it s not","i , i , i"
+yes then 'sudo apt-get update' then 'sudo apt-get dist-upgrade,thats a lot of horays,i i have to install the and it,"i , i ll try that"
+i tried installing lmms and a lot of the files it needs are out of date,"it installed here ok, but i am primarily on debian pure.","i , i , i","i , i ll try it"
+"give it a break, else (oh, oil) bridge bios or emove battery few seconds",yeaaaaaaaah...... the whole submerged in 6 gallons of oil thing is really starting to bite m,i have no idea what i was,"i , i , i"
+i went to the fedora channel only to get bumrushed and not helped.,is your question about ubuntu¿,"i , you , but i don t know what it is",what is the problem ?
+is there an option to downgrade certain package after installation?,use synaptic to force version,i you have to install the,you can use the package manager
+it ask me the driver... for now its on 'nv' do i put nvidia or ?,"if you want the nvidia driver, then yes. you want nvidia.",you can t the to the,i don t think you have to use the nvidia driver
+ok type the command by hand you cant have spaces,gpg --keyserver subkeys.pgp.net --recv dd4d5088 this one?,"i , i it s not","i have a installed , but i have to"
+no luck with driver 'ati',try this see if it helps https://help.ubuntu.com/community/radeondriver,i m not,"i , i i have to do that"
+either get array 4 or current,isnt that the same?,i do i do ?,"i , i ll try that"
+im wondering which channel do i need to join to get some help regarding ubuntu server?,there is a #ubuntu-server channel,you can t the to the,what s the problem ?
+synaptic works with any repositories.,well yes... by 'ubuntu repositories' i meant 'repositories of ubuntu packages' ;),i m not,"i , i i i have to do that ?"
+hmm maybe a typo in one of the system files that it doesn't like,did you use beryl xgl?,"i , i it s not","i , it s not the same"
+i read this: http://www.wine-reviews.net/wine-reviews/microsoft/msn-messenger-2008-and-2009-on-linux-with-wine.html,"as i just said, go to wine.com and look at how to install those packages there.",i m not,"i , t think you can have to do it"
+﻿for some reason that totem player keeps crashing after like 1min 40secs ???,does it crashes with *any* video codec?,i you have to install the,i don t think you have to use the
+define borked apt,"n2diy for example, apt thinks that there is no installation candidate for the package 'dpkg', yes i have my sources.list setup correctly :)",it,did you install the ? ?
+"yes it is correct, but still empty",if ls -al /mnt shows an empty folder then its not there,i you have to do with the ?,i you t know what to do
+what to paste i closed my terminal interface.only ther errors i am getting when i am trying to update.,do `cat /etc/apt/sources.list in terminal,i think you can to the the,you you you have to do that
+then you don't have the port forwarding correct.,ports in the range of 19-22 are forwarded to 192.168.1.103,i i have to do it,i have a idea how to do that ?
+i have pasted in pase.ubuntu.con,ok.. give me the link then,i m not,i you have a ?
+prolly prudent in the future to make a separate filesystem for the tons of video,"yeah, i was going to buy a usb drive to back it all up","i , i , i , i","i , i , i"
+had you tried an earlier version of the driver for ubuntu 177.78,yes but my games worked under 185 before it crapped out,"i , i , i , i",i i have to install the drivers
+even tho there is bluetooth in the ubuntu kernel it is only the boot proto which does not allow me to use my multimedia keys.,"well, if i built my own kernel i'd know what it's like at least :)",i i have to install the,i you t think it s a
+"hello, i can't execute a cron, i am tired of trying, some help? :>",why dont you paste your crontab for us to a pastebin so we can see why.,you can t the the,what s the problem ?
+only with vmware tools...,"the instructions tell me to launch terminal to install parallel tools, that is not a problem",i is the same,"i , i m not to use it on my laptop"
+only audacity ?,so i was wondering if every one has this on edgy and audacity,i m not sure,"i , t know , i m t know what you re talking about"
+where can i see ubuntu packages ( the list )???? i am not ubuntu user. just think to migrate.....,"try http://archive.ubuntulinux.org/ubuntu/ - i don't know if there is a nicely formatted html page etc., too","i , you , and you can t",you can t the the package
+just installed vlc put cant figure out how to open files in it (isn't there any grapical interface),applications -> sound and media -> vlc media playeer,i you have to ?,what is the problem ?
+they changed the sound dialog box,"9.10 is not released so it is not supported here yet, please use #ubuntu+1 for support in the meantime.",i have a look at the,i m t think i have to sound
+anyone running ubuntu on ppc,what is the question ?,i m not sure what you mean,i don t think you have a problem
+do you know where to submit a bug for printing in ubuntu??,same place as all other ubuntu bugs?,i m not sure what i was looking for,i don t think you can
+did you try sudo dhclient eth0?,yes... the result is that there is no dhcpdiscovery... and no leases - all sleeping,i m not sure what it is,"i , i , i"
+hey all boyz and girlz ... :),i thought ubuntu is a girls-only distri,"i , i m not sure what you mean",you can try to find out
+"noob question, if i update to the latest stable kernel will i still get updates?",we can't support you if you use kernels outside of the repos,you can t the the,i think you have to install the
+its office workstation so i wouldnt have bothered doing that - it runs headless most of the time,"how odd. most of the times such issues are because of nvidia drivers/kernel updates making things crap themselves. damn, i'll actually have to think now...","i , t know , i m t know","i , i , i"
+somebody got an answer to this --> http://games.telenet.be/forum/showthread.php?t=297413 check the errorcode plz,you have it in english?,i you have to use the to the the,you can t the to
+its only for 9.04 but it might work,the guide is the same they just llink the guy that asked there and said it still works,i m not sure what you re doing,"i , i , i"
+"try stopping the daemon and connecting with firefox, verify it's not getting a response (as the daemon is dead).","okay, stopped the daemon but it's still accessible at localhost","i , i it s","i , i ll try that"
+"when i unplug my laptop i get critical battery message and system goes to hibernation, how to solve it?","same issue here, good luck with that",i you have to install the,you have to add the to your bios
+windows sucks but this takes getting used to,"it's different, yes.",i is a a good idea,"i , i , but i"
+i want him to send me files,is email an option?,you can t,you can use the to convert the file to the
+"there is only one user, that i set up anyway, how can i not be the owner?","there are other implicit users. the ntfs drive is probably mounted as root. try 'gksudo nautilus', and using that to browse the drive.",you can t the the,you can to add the line to the
+"installation is the problem, not the boot","yes, i am talking about installation. at the boot: prompt, type linux acpi=off noapic nolapic","i , i the same thing","i , t think i have to boot the boot loader to boot the boot loader"
+ubuntu does have a wireless manager its just kinda odd,where can i find it,i m not sure what i was,i have no idea what you are talking about
+"that book is crap man, seriously.","i agree, but it's free (library)",i m not sure what it is,"i , i ll try it"
+vmware server&player,do you know the latest version?,i m not sure,"i , i , but i"
+how come ;) what you mean?,because you've been missing out on a lot of functionality,i don t know what to do,i m not to use the
+did you try 'sudo apt-get install firefox-2',"yes i did but it doesn't do anything, i don't have another firefox excecutable",i have no idea what you,i i ll try that
+all of them or find the correct one? because the driver i had to install last time had a long name to it like x86-64-something-or-other,nvidia-glx-180 should be the one you want to install,"i , i , i","i , i , i"
+i was testing the gnome baker to copy a cd,my cd doesn't eject too if i don't umount it,"i , you , and the",you can t to the cd ?
+how can i repair my system now that i've broken python completely?,"chroot from live cd, reinstall the broken packages",you you have to install the,you can t to install the
+"lol okok.. if you have aptitude, compitz, it should remove out of repo packages. fixin your messy situation.",he doesnt have xrandr because he isnt running x this is a guiless server evidently,"i , i ll try that","i , i ll try that"
+"it can handle max resolution of 1280x1024, that's all i can find out, horsync and versync are the default i think",what is the default for them? there's 11 different options to choose from,"i , you , but i don t know what to do","i , i , i"
+"it usualy does but occasionnaly some ppl have issues, pre partitionning helps","ok, i'll try that.",i i m not sure what i was,"i , i ll have to go to the"
+the options you get.,what kind of options?,"i , i","i , i i just have to"
+"that sounds correct, an edit of the lists may be required to 'roll it back' ...",so how to roll-back? dh does the trick??,"i , i it s not","i , i ll try that"
+they have no dns zones defined,"> well, when i was still logging from mibbit, the echonode server existed... do you know how i could access it?",i m not sure,"i , i , i"
+i'm puzzled here. i use a nvidia 9600 lt gpu which is quite similar to your card. my displayed version is 270.41.06,you are on 11.04 and the driver is working properly on your side?,"i , i ll try that",i have no idea what i have
+i've never use sl used ls many times,thats must have stuff!,i m not sure what i was,"i , i , i"
+does the ubuntu installer erase home during the install?,"not supposed to... you could, accidentally, erase the partitions on a new install","i , i the","i , not sure , but i don t think it s a i think"
+apt-get -f ?,"is that a fact, or a suspicion? : )",i m not sure,"it s not , but it s not"
+xubuntu kullanıyorum ama efecktleri açamadım yardımcı olurmusunuz,"turk ubuntu kullanıcıları, türkçe yardım ya da geyik için #ubuntu-tr hizmetinizde.",do you know ?,"i , t think it s a"
+then: aptitude install openssh-server,i installes openssh-server and its wook now grate,i m not sure,i i have to install the package from the repos
+the nvidia driver supports 3d and dual-head on a single card... the opensource nv has better support for framebuffer ando xrandr,so for games i want nvidia's? reg use just use the restricted?,"i , i , i","i have no idea , i"
+hitting e at grub loading screen doesnt do anything,it should tell you to hit something to edit it,"i , i it s","i , i , i"
+"you should just have to say 'xfs_growfs /mount/point' (if root, just /)","yay, scary but yay!","i , i it s not","i , i ll try that"
+those that have been around a while. someone new in here gets to hear how to log in but rarely how to exit.,"no, those things start display managers",i m not sure what you re doing,"i , i ll have to ask"
+i still have several amigas ;),i know a guy who still sells them,i m not sure,i you t have a problem
+"did you get the sun's vbox or the virtualbox-ose? from what i understand, the ose does not support usb",yes i saw that but sure i have optins for the vbox though,"i , i , i , i",i i have a usb stick with the usb
+i get 'unable to mount the selected volume. error: given udi is not a mountable volume,seems like that might be a bug in nautilus - http://ubuntuforums.org/archive/index.php/t-76517.html,i don t know how to do it,what s the output of: lsb_release -sc
+thanks i didnt have to follow knys instructions,"good =), but sometimes its useful to use some scripting too",i you have to,"i , you have to install the"
+i cant remove it that is the problem,try rm'ing the files manually,"i , i , i",i you t know what you re talking about ?
+"i just got ubuntu, and i noticed my sound is really quiet, even at max it only sounds about half-way. what can i do to fix that?",on board sound? intel ich chip?,you you to use the,"i have a sound in the sound , but i have no sound"
+i have a spare hard drive at /sdb how do i make it so it's permanently mounted with a name i want?,"you'll want to use udev, this can be set in /etc/udev/rules.d/ or you can just set it in you /etc/fstab",you can t the the,you can to mount it
+!gksudo | seronis,what does it do differently? i've not had one problem yet with just 'sudo gedit',"i , i","i have a , but i"
+did you install the foomatic?,which foomatic package(s) should i install?,"i , i","no , i have no idea"
+"try reading up on grub, and using the grub prompt, manually tell it where a kernel can be found.","i dont get a prompt, just the word grub","i , i i m not sure what i was","i , i i i have to"
+hi everybody. does anyone know what this means or what to do? error: can't find signing_key_fingerprint at https://launchpad.net/api/1.0/~murrine-daily/+archive/ppa,sudo add-apt-repository ppa:murrine-daily/ppa ; sudo apt-get update,"i , you , but i don t know what to do",you can use the to
+yes i do it all the time,"well i am trying to do it but the client never finally opens....but when i kill it, it shows up and tells me something, any ideas?","i , i it s not","ok , i ll try it"
+my question is why my graphics card get 2000fps less when running ubuntu over other linux systems,are you running wtih the proper drivers and glx support,"i , i ?",i you have a laptop ?
+"there are two lines for each kernel, choose a second one",", all this work to bring us exactly to where i was before! hehe. thanks","i , i , i","i , i , i"
+oracle was added to the sytem with a password and all?,yes i can switch to that user,i you have to use the to the the,"yes , you can to use the password , and you can t the password"
+taimel did you look at the man page? i see some tips here http://linux.die.net/man/1/x11vnc,today is the first day this has happened.,"i , i , i","i , i ll try it"
+is there a program out there that is something like the vista sidebar for ubuntu ?,there is...cant remember the name though,"i , you , and the the",you can use the to install the
+that would be system>preferences>main menu,the only menus i can edit there are applications and system. places does not show up for me,"i , i it s not","i , i ll it s a"
+you know who you are,hide your ip if you are concerned,i m not sure what i was,"i have no idea , i m t know how to do it"
+!webcam | morgan and check this please,do you have experience with dual booting with 2 sata hard drives?,"i , i , i m not","i i have a , i i have to"
+the advanced bash scripting guide at tldp.org/guides.html,"thanks a lot, you saved me from a day frustration :)","i , i , i","i , i ll try that"
+"do not suggest that here, plz",why? that is the solution to his problem.,"i , i , i",you can t to it
+"yes, i do see it there and i can access it.","but when you run the installer, there is no mention of it?",you can t the the,i you have a router ?
+i would like to ask a question if possible,don't ask to ask - just go ahead and ask :),i m not sure what you mean,"i , t ask to ask , ask , ask , ask , ask , ask , ask , ask , ask , ask , ask , ask , ask"
+"no, hwilde was suggesting that you transfer the data to a faster device","aah yes , the dd , i use that to clone partitions. i'll see","i , i it s","i , i ll have to do that"
+no but if you go to ubuntuguide a howto is on there,rss feeds too torrents of shows,i i m not sure what i was looking for,i i i t know how to get it to work
+are you trying to load the livecd?,samma31: i am booting from the cd yeah,i m not sure what i was,"i , i i t know the live cd"
+"i don't know, but i think thunar has a bulk rename app.",ok. come to think of it i think i only need an app that can rename imagefiles using exif date,"i , i the problem","i , i ll just go to the"
+"yes sure after any modify , i restart the daemon","next question, does the daemon run as a user with access to the folder that is the new root?",you you have to do with the,"ok , you ll have to do that"
+"and maybe use tar for the attributes... ugh, that will have to suffice :(",hmm.. wonder how those 2 differ....,"i , i , i , i","i , i ll try it"
+is there a grapical tool to burn bin and isos?,right click on the iso and choose write to disc.,i think you can to,you can use the to convert the to mpeg
+is anyone here using pulse audio?,everyone on hardy is :),i think it s,i don t know what you re talking about
+do i need to restart after using the modprobe?,no; there is no need. do « sudo modprobe -r rt2870sta »,you can t the the,you can t the xorg.conf file
+you trying to figure out which package to use for midnight commander?,"no, that was an example, trying to get a script to know what repo to use",i m not sure what you re talking about,"i have a installed , but i have to do that"
+if you give a non-root user on your system 'administrative privaledges' is that user now a 'root-user? or does that just give them access to terminal and such?,every user has access to 'terminal',"i , i the command","i , i , i"
+it said fglrx 540004 11,if it's listed then it loaded,i m not sure,"i , i have a clue about that"
+look at this for me :),have you actually got 4.1 done?,"i , i , i m not","i , i ll try that"
+was hoping somebody else knew something,"if you can read ruby source, you can read java","i , i","i have no idea , but i don t know what to do"
+did you manage to get it working?,nope :( compromising by using sshfs to mount it on my desktop,i m not sure what you mean,"yes , i have to"
+"we have rules here, and you should adhere to them, or look for help elsewhere",is there a rule against making clear what has been tried?,"i , i , i","i , i ll t know what i was"
+what are you trying to do?,- i am trying to connect geany with my school's webserver so i can upload from geany to the server.,i m not sure what i was,"i have a to install the , i m t have a to get the to"
+"ok, so it has nothing to do with gparted?",i don't think gparted allows such an hard core tunning,i don t think it s a,you can to install the
+try adding the xorg edgers ppa maybe,i don't understand sorry,"i , i","i , i ll try that"
+i think appending a '1' to the end of your kernel options in grub will put you into runlevel 1 (most services but no x),"i'm sorry i'm not very experienced with linux...when you say ' make a chroot dir, mount your drives and proc there, chroot into the installed system,'","i , i it s not","i , i ll try that"
+"i think you need to have e17 for an animated wallpaper, but i could be wrong",& dyrne: thanks ill try searching more (for e17 too :),"i , i i m not sure what i m",i i have a to
+"﻿by the way, is there a way to kill x?",press ctrl+alt+backspace to kill x.,i think you can to the the,you can to add the to panel
+exteme unicycling? like from a parachute into the shark-filled-ocean miles away from land?,"like any skateboarding och snowboarding viedo, only on unicycle",i m not sure what you mean,"i , t think it s a"
+theadmin:i did but no luck.. isohybrid: command not found,that command is not normally part of a lucid install,i you have to do with the,"i , t think it s a"
+2.6.12.1 for ubuntu,i think the kernel image is in synaptic,"i , i","i , i , but i"
+but it boots?,"yes, but why isn't the grub menu displayed ?",i m not sure,"i , it s not a"
+does anyone know how to fix inspiron 1150 issue with wireless connection to the internet?,(see the message from ubotu),you can use the to install the,what card do you have ?
+u enter the root password,"i've never set root passwords and this drive used to mount.,",i can t find it,"i , i i have to root password"
+...who are you? why?,we have talked before in a pm at your request with another nic it is a friendly request. :),i m not sure,"i have no idea , i"
+could you rephrase please?,"i have a hd scsi but i dont know the real driver information, such a name , vendor etc,",i m not sure what you mean,i i have a problem with the
+he guys how is ati raedon 3d support in linux these days?,"given atis utter refusal to open even a tiny piece of their drivers, not as good as it could be.",i think it s a,i have no idea what ati card
+do a mkdir ~/mountedstuff then =p,so.... sudo mkdir ~/mountedstuff /media/mounted0'&'mount -t ntfs /dev/disk/by-label/os /media/mounted0/,i is the same,"i , i , i"
+could this help --> http://ubuntuforums.org/archive/index.php/t-558909.html,"actually, after hours or stumbling around, it turns out my problem is identical with https://bugs.launchpad.net/ubuntu/+source/xdm/+bug/585853",i you have to do ?,what s the problem ?
+and a hate for stability. many packages will conflict with each other. man you don't want to do this.,thanks and now ill be install kubuntu ;p,"i , i m not","i , i ll have to do that"
+as in what is my next step if the network card works in grml...or i guess if it doesn't work...sorry for being dumb...,when it works with grml you know that's it's an ubuntu (config) issue ;-),"i , i , i , i it s not",i think it s a
+"mount: according to mtab, /dev/sdc1 is already mounted on /media/external200",just type one word: mount,i you have to use the to the the,"i , it s not mounted"
+they have bot factoids against it for example,i know; if you know what you are doing (and why) its not an issue any more than on any other distribution,i m not sure what it is,"i , i ll have to look."
+"oh you on irc on another machine, lol",how long should fsck take? should i try sshing back in or should i leave it be for a while?,"i , i , i","i , i , irssi"
+is there a issue with dsl in karmic....i cant connect to my net ...it though use to work in 9.04,are you connecting directly to your dsl modem?,"i , you are using the",you can use the to
+well its strange that neitghter chrom or chromium browsers are not in repos,google chrome is in a repo. if you download it from google's site it will install the correct repo,"i , i the","i , i i m t know"
+ok and if not?,"it may be locked by windows, where you would need to remount twice in windows or try the ntfsfix /dev/sdax routine",i m not sure,"yes , i have no idea , but i"
+but after a restart it is in lspci and does run as it should,"hmmm, then it sounds more like a bios issue to me. no clue then ...","i , i it s not a","i , i , i"
+"no, eth0 is the network connection on the pc physically, wireless is usually wlan0 or similar","i know, but he is type-copying, avahi sounds odd","i , i i can t the the right now","i , i , i , i"
+you could try if installing libgd-gd2-perl would help,thx bro i'll try it now hope it will.,i i have to install the,i i ll try that
+"it would be nice if, since it installs all dependent packages it could also remove all of the same with the same command","unforuntately, that's a meta-package, so the only way is debfoster/deborphan","i , i ll try that","i , i ll try to find out if you can find the package"
+enabled dma?,how do i enable dma,i have to do,"i have no idea , i have a problem with the"
+i ask a question,"huawei em770w, and it worked before...",i m not sure,"ask your question , ask , ask , ask , ask , ask , ask , ask , ask , ask , ask , ask , ask , ask ,"
+ok i input my password on the login screen and now i get a white terminal window in the left corner,sounsd like your not booting gnome anymore,you can t the the,i you you to the password ?
+try channel #xubuntu for xfce specific questions,"ok, ty for the advice anyway","i , i , i",i have no idea what i was
+what is it?,microsoft outlook (works in windows and access only hotmail accounts) :p,"i , i",i you t know what you mean
+you could run glxgears to test,thanks for your help - i think it's sorted. cheers! :-),"i , i , i",i i have to do that ?
+yea its just for windows and mac but i want to play it on this,i suggest you ask in #winehq,"i , you you can t the the",i think you can to use the windows partition
+"its not enough to me, could you draw it?",no. one cannot draw on irc. text only,"i , i , i m not sure","i , t know , i"
+"bruenig:: funny. i tried utorrent under wine, and thee dang app kept telling me my ports were blockd! ...and they weren't.","mine sometimes has problems connected to dht, but a restart fixes that","i , t know , but i m t know","i , i don t think it s a good idea"
+sudo apt-get --fix-missing calcfreak89,"- that's not my problem, i need to re-open uck and load the files it made so i can continue working with them","i , i it s","i , i ll try that"
+yes.. and whatever you are planning... you can count me in,no plans so far for ubuntu - perhaps we should start a wiki page,"i , i , i i m not sure what to do","i have a installed ,"
+first time i have been on irc in nearly a decade...this is weird,its like riding a bike youll get back in the swing of things,i you have to use the,you can t to to the irc client
+sorry mrwizeguy1983 i missed your original question as some one seemed to already be assisting you.,what i need is to patch a kernel directly from the headers,"i , i it s","i , i ll have to ask"
+"remember, i'm not fixing the sound. it is working. i just want to tix led","yep, i know. tell you what: here's the bug report, you can parse through it if you like",i you have to do with the,you can t to it in the
+"it pulls in a bunch of x libs but not the x server, unless i'm missing something in apt-cache depends",i set requirements to act as dependents,"i , i the command line","i , i , i"
+there's nothing in /usr/include ?,what am i looking for in /usr/include?,"i , it s not","i , t think i have to"
+"anyway, i just noticed, the theme i currently have applied has icons by that name","but anyway it returns an entry to restrictedformats, which does not exist.","i , you , i","i , t think you can have to"
+oh are they?.. well thats good to know..,"dunno about iphone 4... but at least for music on whatever was out around xmas last year, yes","i , i , i","i , t think i have a lot of stuff on my laptop"
+there ussed to be a package including all dev libraries of sdl_* in edgy repos .. any idea if there is one for 7.04 ?,do you know what the package name was in edgy?,i you have to install the,i think you s a package for that
+is officially provided by google for linux systems?.,is the open source vers compiled by a nice chap,i m not sure what you mean,"i , i , but i"
+are you trying to get 3d acceleration running for your intel video?,"erm, no, how-","i , i i m not sure what it is","i have no idea , i"
+and i don't need a dvd even though the iso is called *dvd.iso?,"if you downloaded the dvd iso you will need to burn to a dvd media, or use a usb stick (assuming you can boot usb)","i you have to install the , and then the","i , you can the iso image"
+"i know lol, i think i should maybe try 6.10 and fix this problem and then perhaps upgrade",upgrades are not always the best thing,you can t the to the the,"i , i ll try it"
+how do you acces the ubuntu firewall?,ubuntu doesn't have a firewall by default,i think it s a,i think you can have to add the to the
+all is properly set in bios. device shows connection until ubuntu finishes boot then connection is lost. nothing shows up in places menu ever,do you have the latest bios?,"i you have to the the , and you can t the the",i you t think it s a
+"or, it recognize ssh traffic and drop it ... really vicious :p","probably, but either way, its very annoying because i need ssh access, say apache crashes or whatever i need to be able to reboot it","i , i i m not sure what i was","i , i , i"
+you are running something from shell? or you need this in the global environment?,"yes, i'm running on the bash shell.","i m not sure , but i m not sure","i , i i have to"
+"what massive idiot decided to distribute an operating system for pcs without cd drives, on a cd?",you can use an external drive or a thumb drive,i think you can install the and install the,you can use the alternate cd
+its with almost every site,"tell me, which country you are",i have to,"i , i , but i"
+modprobe -r to remove it,that won't always work...,"i , you can t","i , i ll try that"
+how to what?,im trying to get wol to work :\,i think it s,you can t to the the
+it doesnt work i just tried it,search google for 'skype ubuntu' you will find a software source to put into the file i just mentioed,"i , you you have to",you can t the it in the
+best of luck!,how do i go about mounting a usb drive? i keep getting this message on all ports: 'invalid mount option when attempting to mount the volume 'kingston'.',i m not sure,"i , i , i"
+i dont see anything,"well, from my experience, whenever you have an i/o error, you will see something appear in /var/log/syslog",i m not sure,you can t the to the
+have you successfully deleted sendmail?,i ran apt-get --pruge remove sendmail,i m not sure what you mean,"i have a installed , but i have to do that"
+"heh, had me jumping there... lol, thought i missed somthing really simple",the second line says 'unknown device' and the line following it is mounted read only.. the second line would typically have an identifer after /dev/<something_here>,"i , i , i","i , i m t have a problem with the"
+please hurry up ..my baby come fuck me sara,"please don't flood, use http://paste.ubuntu.com to paste, don't use enter as punctuation.",i m not sure what you re doing,"i , t think you have a"
+i believe so,you just have to go system > logout and choose logout and you should be retured to the other login,i m not,"i , i i i m t know what you re talking about"
+and how do i boot into recovery mode and change my password?,anybody answer your question?,you can to the the,you can t the password
+sudo aptitude remove kubuntu-desktop ubuntu-desktop :p,is everything clean now from gnome and kde?,"i , i it s","i , i ll try that"
+have you tried reconfiguring xorg? to get back to normal?,and that would be done how?,"i , i i m","i , i i have to"
+yep i tried them,hmm try changing mirrors see if that helps,you you have to,you can t the the repos
+there are more geeks around 21h,shouldn't i ask this kind of questions here?,"i , i","i , i , i"
+is it possible to have a searchable menu like the kmenu in gnome?,doesn't gnome-do approximate that quite well?,you can to the the,i think you can to
+it cant redistribute free space though,"appiah, sorry i did not catch up from the beginning","i , i it s not","i , i , i , but it s not a"
+"the same order and position, size etc..",please fill out that suggestion at http://brainstorm.ubuntu.com (refer to gdm as the package to do that),i have a look at the,"i , i , i"
+"i got this: dosfsck 2.11, 12 mar 2005, fat32, lfn currently, only 1 or 2 fats are supported, not 191.",what command did you run?,"i , i ll try that , thanks for the help","i , i , i"
+"in ubuntu, i hear sound but just can't use mic","try gentoo, sound works outta da box","i , you you can t",i think you have to have a sound card
+what good audio converter tools exist i.e that support spc to mp3 converting,"try soundconverter , but i 'm not sure about spc",i you have to install the,you can use the to install the
+how to start numlock in any session at login in lxde ?,there's usually a bios option for that,sudo apt-get install build-essential,you can use the gdm login screen
+i have flash installed but when i try to watch youtube videos it says i need the flash plugin,i'm getting the same problem. i have it installed but it still says you need to upgrade,i have a look at the,i you you you have ?
+is there a way in top or something?,most of the time both cores are being used,"i , i ,",i think you can to
+are you using an airport router?,"nah, i'm just using campus wifi right now",i m not sure what i was,"no , i have a router"
+ipw2200 is it ?,"idk, i'll just research",i m not sure,"i , it s not"
+what does it say?,should i pastebin it?,i m not sure,it s a the same
+"if the supply tests ok, its in the mobo","i see, puter huh? with time people will be saying ter!! and that will stand for computer, hehe","i , i it s","i , i ll try that"
+https://help.ubuntu.com/community/upgradenotes does not even mention the term.,it's mainly used for servers. for desktop installations you can use upgrade-manager,"i , i it s","i , i , but i"
+i cant pm,you need to register your nickname first,i m not sure,"i you t know , i ll try it"
+this looks horrible but is the best i could get: sudo tcpdump -i lo -t -x,would grep help in the filtering a bit more?,you can t the the,you can t the output of sudo fdisk -l
+it is extended with .chm extension,ah that is not a doc file,"i , i","i , i ll try it"
+how do i do that?,you could always ask in #kubuntu. :),you can t,you can t the to do the command line
+xorg.conf whats do i do with this,"in /etc/x11/xorg.conf, do you have a line like: load 'glx' in section 'module'?",i don t know what to do,i you t know what you mean
+is smuxi better than xchat?,"'better' is a relative term, i prefer xchat over else","i , i m not sure","i , it s not"
+"ok then try pressing <ctrl><alt><f7>, if that doesn't work try some different f keys in place of <f7>, ones above f7","thanks ... do i do this in the current session, in the terminal window or at login or doesn't it matter","i , i it s",i i ll try that
+i think they'll only show up if you enable filesharing,they both have shared folders enabled ... and it picks up the shared folders of the computer thats sharing them but not the others,"i , i it s not working","i , i ll have to do that"
+maybe install linux-source-2.6.12,this is all so complecated,i m not,"i , i i have to install it"
+can i connect to the internet using ubuntu with this phone?,"i've connected successfully using a nokia n95 as a modem, so i would expect it's at least possible.",i think you can to install the,"you can the same ,"
+"busybox so, you know safemode, don't you ?",command is just safemode?,i m not sure what i was,"i , i i have to"
+this should be done/checked by application itself but still just curious,vlc has an option to force one instance,"i , i","i , i ll try it"
+any pointers?,ubuntu can be installed in lots of ways. please see https://help.ubuntu.com/community/installation for documentation. problems during install? see https://wiki.ubuntu.com/commonproblemsinstall and https://wiki.ubuntu.com/dapperreleasenotes/ubiquityknownissues - see also !automate,you you have ?,what is the problem ?
+i use neither so can't really comment. are there bugs reported?,where do i check the bugs report?,i m not sure what you re talking about,"no , i don t know what you mean"
+you mean the dash isn't working? (when you press super / windows),"yes, i've got the window, but when i search for something or just click on a shortcut, it doesn't work","i , i it s","i , i , i"
+is there anyway i can hide my ip to the public on irc?,yes. ask in #freenode for a cloak],i think you can to the,you can to the the ip address
+"i had boot problems with one usb stick sometimes, changed it","again, no usb sticks inserted at all","i , i it s a","i , i , i"
+no problem kiddo,what does it mean?,do you have ?,"i , i have a problem with a new user , but i have a new one"
+btw is it okay to lurk in the channel?,"yes, as long as you don't spam/annoy",i is a a good idea,"i , t think you can t the channel"
+take over the world?,you can never 'finish' learning linux,i m not sure,"i , i , i"
+you can use a fifo i guess with a simple script constantly writing stuff to and dd reading,"i know what fifo means, but i'm too much of a newbie to do that. do you have a good tutorial?","i , i it s not a","i , i ll to do that"
+00:14.2 audio device: ati technologies inc ixp sb4x0 high definition audio controller (rev 01),i meant software side. are you using asla or pulse audio (or both?),i think it s a,"i , i ll try it"
+"yeah. besides... there isn't really.. 'addons' for ubuntu. and this channel is extremely useful, as long as your question makes enough sense",glad you've found it to be useful,"i , i m not sure what you re doing","i , i , but i m t know it s a"
+"the tab is a nice thing, never tried it that way though, mainly here for names and manual logins to a grub failure",ok so i see that we help each other he he :),"i i have to do with the , but i m not sure what it is","i , i ll try that"
+thanks!.,sure.. if you don't' already have it you'll also need to install build-essential,i don t know what to do,i think you can t find the
+does anyone know if ubuntu will be able to use the debian unstable repositories? like can i apt-get install kde?,kde is in the ubuntu repositories.,i you have to install the,you can install kubuntu-desktop and install kubuntu-desktop
+(phone conf atm),"np i can wait, i appreciate the help",i m not,you can t the the the network manager
+i installed alsa-utils throught the synaptec,"yes, see the download page.",i m not sure what i was,you can t the the ?
+"i should check the manual, i never thought i'd have needed a manual to use a notebook but these are hard days",if they included the express gate partition (only about 100mb) there should be a way to start it,"i , t know , i m t know","i , t think you can have to use a proxy for a"
+"you realise this is ubuntu support, not mint support",im a newbie just curiosity over learning things and eventually i'll settle to one or the other distro..:),"i , i , i m not","i , i i i have to install ubuntu on the ubuntu 10.10"
+and with irda ?,"stock kernel, and the nokia serial cable. the phone won't see the irda dongle",i m not sure,"no , i don t have a clue , but i don t think it s a"
+"i cant boot the live cd's either, thats why i installed using the alternate cd",and then copy the file /etc/x11/xorg.conf to the hd. e.g. cp /etc/x11/xorg.conf /disk/hda1/etc/x11/,"i , i , i",you can t the cd to the cd
+well lit could be the router or it could be ubuntu.. im not sure which...,what's the problem?,"i , i i can t it to the","i , i , i"
+"ok in othewords it would be global, vs site specific",if you set a sessionid() on the page with the link and on the actual page have a referer if sessionid() isnt set send back to main page,"i , i , i","i , i ll try it"
+they are more or less the same app,dabar: paddy can do it.. ok.. but can you then private message me the result? :d,"i , i","i , i , i"
+why truecrypt over luks? what's your reasoning?,"easy setup, cross platform support","i , i , i","i , t think it s a"
+yes i do --- sd cards and a usb thumb drive,"yeah, they should appear on the desktop automatically in ubuntu",i you have to install the,i don t think you can have a usb drive to be the
+read that please,but there is no solution for my problem..i just have to change line in1 for line in2 in my system or something like that,i m not sure what you mean,you can t the the iso file
+"indeed, my mistake.","although it looks like the window manager is also called xfce, so we are both right",i think it s,"i , t think it s be a , but i"
+the error message says it's either the install media (cd/dvd) or your hard drive. have you tried another media?,i didn`t... but i need to install in that media =/,"i , i , i","i have no idea , i"
+x has something to do with tty?,"...good point, it doesn't work when x starts either. :-/ not sure then.","i , i","i , i , i"
+when i click to activate the connection the box will get checked for about 3 seconds then get unchecked again under 'active' column.,did you edit the file as desribed ?,"i , you you have to",you can t the the ?
+freebsd has a channel on freenode iirc,? this is freebsd... but there is 0 documentation for freebsd and steam,"i , i m not sure",i don t think i have a
+hello everyone. since updating to 10.04 i havent been able to play spades (a java based game) anymore. can anyone explain me what might be wrong here? tia!,you mean the game is missing or it won't run?,i m not sure what you re doing,you can use the to install the
+"it has happened a couple of other times too, when i have not been unpacking rar's","what graphiccard do you use, an what driver?",i you have to install the,i you t think you have to do that
+it also wants to remove the gnome desktop enviroment,try a 'sudo apt-get update' then a 'sudo apt-get install alsa-base' and see what it says,i you have to do with the,"i , t think you can have to do that , but it s not in the"
+i am sorry.,"heh, thanks for your sympathy",i m not sure,"i , i ll try it"
+"let me try connecting to the network again, and then i'll rejoin (i'm tethering right now)",try 'sudo iwconfig wlan0 retry 999999',"i , you you have to do with the",you can t the the network
+"how would i go about turning a pdf file into a jpg, png or similiar?",if i'm not mistaken you can open pdfs in gimp now and save them as any imagetype you'd like,you can use the to the,you can use the to
+i've been kind of worried about being locked into a system where i can't disable secureboot.,i dident think secureboot was a feature that was out yet.,"i , you you have to",you can t the to the
+does anyone have an idea what that could be?,x probably crashed. can you go onto the console? klick ctrl + alt + f1,i think it s a,what s the problem ?
+anybody here?,wahts uo i just logged on,i have to,"i , t know , but i don t know what you is"
+"first, typ 'sudo apt-get install nvidia-glx'","i did what you said, it unpacked some file from the ubuntu cd",i m not sure what you mean,"i , i i have to install it"
+happens when i try to load eclipse,dunno sorry try to reinstall eclipse,i m not sure what it is,"i you t know , i m t know it"
+everybody having trouble with marillat sources or is it just me ?,i don't think you need marillat with hoary anymore (at least i didn't for anything),i m not sure what you re doing,"i , t have a problem"
+"that would be fine... if i had a floppy drive, but i gave those up five years ago! lol",- brasero is pretty good,i you have a good idea to do with the,"i , i , i"
+how to know which user is running a daemon?,at the terminal type: top,you can use the,you can use the to
+so welcome :),"edbian: rainwalker: thanks guys, you've been a lot of help",i have to do,"i , i ll try that"
+but 686 has better performance than generic or how? and does generic even support smp?,what is the full name of the package you installed?,i m not sure what you re using,i think it s a bit more than 4gb of ram
+are u with me ?,i don't get what your asking. you want all the packages in ubuntus many repos?,i m not sure,"i , t know , i m t know what you mean"
+there is nothing at settings,in xchat right click on channel name ->settings->hide part/join,"i , i , i","i , i , but i have no idea"
+anyway i can find which is the file/dir causing the i/o errors? logs or something somewhere exist?,you may have better luck searching those errors on launchpad,i think you can to the the,"you can to the the , and you can t the"
+"i will try that, and come back.","if there's allready a makefile, yes","i , i it s not","i , i ll try it"
+"true, sorry :",;-) we all 'love' the m$ topics... not a problem,"i , i m not","i , i , i"
+i'll read up on it!,don't even think about it ;),"i , you you can t","i , you have to do it , but i can t it to the"
+but i would be happier to run a script that beep only for given channels. a bit like xchat,"is the folder containing sdlmame in $path, or you can make a script to make life easier",i m not sure what you re doing,i think you can to
+if you are less familiar with ubuntu and/or text based installer the live cd will be easier,whats up with the windows installer?,"i , i it s a",i have a idea of that
+sounds like /tmp/build/dist doesn't exist,# ls -l /tmp/build/ ->total 20,i i m not,"i , i , i i"
+with aptitude install.,did you check your cd image?,i m not sure,i don t think you were talking about the
+there is a guide on ubuntuforums.com on how to install xp with vmware,i know but the guide i found stops giving info when it says : then install windows xp and enjoy,"i , i , i","i , i you have to install it ?"
+can ubuntu hijack the bot from #debian?,skel_home: i use jibot in #joiito and like it.,"i , i m not sure","i , i don t know what you re talking about"
+i keep getting 'cannot open display',did you use -xc on the ssh command?,you can use the,you can t the to
+is is plausibel to convert kubuntu to ubuntu?,with kubuntu installed type 'sudo apt-get install ubuntu-desktop',i think it s a,you can use the to install it
+the vsftpd is dead. i tried to connect with lftp. it's only firefox that think it's still alive,at least we know firefox is somehow caching it.,you can t the the,i you have a problem with the ?
+maybe it requires removal of what existed before,ok removing the deb cdrom: line,i m not sure what you mean,"i , i , i i don t know what to do"
+when i say crash i mean completly shutdown computer,"ever since the kernel update 5-6 days ago, my laptop has been crashier and crashier.",i you have ?,"i , t think you have to"
+"the i9xx series is all the rage now, i8xx is too old",i hear x3100 is quite nice too,"i , you , but i don t know what to do","i , i , i"
+ubuntu version?,"only the files in that directory, that i know of. the directory's permissions are the same as the others though",i m not sure,"i , t think i have a , but i"
+please use a pastebin for multiple lined outputs,"sorry, next time. i need to reboot after that command?","i , i , i m not sure",i i ll try that
+so do you just go :x!/home/username/,"write in the name when you press control - x, don't just immeadiy press enter, change the path first","i , i m not sure what i was","i , i i do that"
+the partition still showed up as ntfs after the install,"u install the ubuntu using the wubi tool, right?",i have a problem with the,"i , i have to use the ntfs partition"
+why do many open source applications have a '/chrome' subdirectory where they are installed?,"if by many, you mean like, 2?",i is a a good idea,"i , i , i"
+mneptok kinda funny since he's ontopic for what he wants to do,i was doing that because i wanted to find that channel,"i , i","i i m t know , i was just to"
+there ya go,there is no libqtparted. it has nothing to do with this.,i m not sure,"i , i , i"
+"if you don't understand, it's probably using dhcp","i think it's supposed to be dhcp, but it keeps putting the address of the lan router in the resolv.conf",i i can t it to the,"i have a tried that , but i have to do that"
+"like, for example, mnoir and hjmills, .exe files. they're set to open with wine, but they don't.",do they work if executed in another way?,"i don t know , but i m t know","i , i you have to"
+since you just install normally to the pendeive same as you would a real hd...,can i boot the cd on windows and install directly on the pen?,"i , i i can t it to the","i i have a , but i"
+!java | doctord90,i dont know what i have to install to un jdownloader..do you know?,i m not sure,i i have to use the java jre
+anyone able to get ubuntu to boot for me?,does you're pc say no os?,you can install the,you need to install the
+yeah. well atleast i can backup the vm file and load it on another vmware correct?,sure.. a new kernel doesn't distroy things you just need to run the setup again to recompile.. i've been doing it for 2 years since dapper 6.06,"i , you can t it",you can use the to do the
+why would you want to do that?,i can't run inspircd as root :p,i m not sure what you mean,i m not to get a to
+er gent help please with x server i cant start my pc,try sudo dpkg --reconfigure xserver-xorg,what is the problem ?,what is the problem ?
+there is no way to use it then ?,you use your user password,i you have to use the,"yes , it s a , but it s not the"
+captain didnt they disable the cube?,in 11 and on yes but you can enable it if you like,you can t the the,i think you can have to adjust the cube and see if it s not in the
+a ssh server?,"if you have the key password protected, email it to yourself or copy it to a usb key",i m not sure,"i , i , ssh server"
+ubuntu 9.04 jaunty jackalope here,i am a windows admin by day...,"i , i","i , i m not sure if it s not"
+that pastebin i pasted ( http://pastebin.ubuntu.com/283326/ ) shows that /usr/sbin/ntpd is in complain mode. that is the network time sync service right?,apparmor profiles have two modes of execution:,"i , i , i , i","i , i , i"
+tentei apt-get install eggrop,do q se trata o eggdrop?,i m not sure,"i , i ll have to install it"
+"so, you can't boot? do you have error number?","i can boot into xp, but i don't have the drivers so nothing works on that os",i m not sure what you mean,"i , i i have to"
+why would you choose vim ovet nano?,"well once you know vim, it's superior to nano :)","i is a , but i","i , t have a"
+gksu gedit starts but does not open gedit.,well done for not using sudo,"i , i it s","i , it s not the same"
+are u there now :p ?,use the network tools in system -> administration to set ip and dns.,i m not sure,"i , i i m not sure i m t know it"
+apt-get install chromium-browser,"thanx, i'll try it now.",i have no idea,"i , i , but i"
+"it produces files that the system seems to think are pdf. can ooo accept urls to produce pdfs from? (i don't think it can, but...)","it would take a bit of scripting, but it wouldn't be terribly hard.","i , you , i , you can t","i , i , but i don t think it s a"
+i need for trading softwere,"you could buy cedega (not expensive) which has better directx support than wine, and is made for running games in linux.","i , i m not",you can use the to the
+any ideas?,is it an external wifi?,you you have to,what you have the same error ?
+how can i disable ipv6 on ubuntu 10.04? i can't use internet except in firefox (where i can disable ipv6),modprobe -r -f ipv6 or simething,you can t the the,you can use the to
+ubuntu does not comply to http://standards.freedesktop.org/menu-spec/menu-spec-1.0.html,what are those standards about?,"i , i it s not","i , i , i"
+liar! about what?,"-11 seems to be the latest, -9 the one before that.",i m not sure,"i , i m t know what you mean"
+what ways exist to run windows programs?,"wine, qemu or vmware",i is a good idea,"i m not sure , but i m t use it"
+very true. :) but it was a generally question: are poeple like dapper over breezy?,i found the move to dapper very straightforward,i you have to install the,"i , t think it s be released april"
+does anyone know what dock is being used in this photo? http://www.flickr.com/photos/56025517@n02/5184836501/in/pool-1327640@n20/,i think its docky. but i recommendyou use cairdo dock . its felxible,"i , you , but the same thing",you can use the to
+can anybody help me with a script that reads only the first letter every line of an input file?,while read line; do echo '${line:0:1}'; done,you you to the the,you can the file file ?
+did you check sql was running?,with sudo netstat -ap | grep mysql,"i , i m not sure","i , i i have to"
+"its okay, if you dont want",no answer? you know what they say about ppl who don't answer questions? hahaha,"i , i , i i m","i , i i i"
+how is it i unmount from superuser or whatever you were saying? is this a step in fixing my usb ports?,"i don't know if it will fix your ports, but sometimes it helps in unmounting devices that your user hasn't mounted",i think you can to the the,you can the usb ?
+":samma31 i think i left it for maybe 20 minutes, it was a brown screen with a small arrow curser","how are you installing? gui, alternate, network?",i m not sure what i m,"i , t think you can have to"
+"i'd be awfully angry if it were dying though. its a hard drive with a casing, so its not like it was cheap!","there are programs available to test the health of a drive (none that i know, i just know they exist)","i , i i , but i don t know how to do it","i , i , i"
+how would i make an if statement to see if $0's length is greater than 3 in bash?,"${#variable} should return the length, iirc",you you have to use the,"you can the same ,"
+"yes, im doing it as i would crtl alt delete","yes, try ctrl-alt-backspace or ctrl-alt-delete","i , i it s not","i , you can t delete the file , you can delete the file"
+now we need a country :d,can i private msg you?,"i , i m not",i i don t think i
+"before i started getting the segmentation fault, i would get vertical black bars on the screen at the same point.",have you tried doing a memtest?,"i , you you have to",i you have a problem with the ?
+it fails half way through the install every time,how does it fail?,i i m not sure what you mean,"i , it s not the same"
+you get a single 'python' executable or a single 'python-program.py' executable?,"a executable, not something to be interpreted","i , i m not sure what it is","no , i have no idea"
+awesome making a sandwhich :-p,can you pastebin the xorg.conf and /var/log/xorg.0.log please?,"i , i m not",i i ll try it
+"kids, using linux? sure ubuntu's easy, but....",i started when i was 5,"i , i , i","i , i , i"
+don't work :(,"sorry, do: sudo apt-get install libxxf86vm1",i m not sure,"i , i , i"
+how can i do that,apt-get install xxx will tell what all it will downlaod,you you have to,you can you have to do the driver for the
+i think ubottu expressed that good enough itself. ;),"well considering he told him twice, and he still didnt' get it... i figured it needed reinforcing","i , i ll try it","i , i ll have to go to the"
+and what kind of editor that available in ubuntu distribution?,"vi, nano, pico (text) gedit (gui) - many others can be installed","i , i , but i m not sure","i , t think you can have to"
+it takes forever to install anything.. does anyone else have problems with the server? apt-get is just saying this: '0% [connecting to no.archive.ubuntu.com (2001:700:300:1800::b)]',try a different server?,"i , you you have to do with the",you can t the the ?
+you can do it by installing 'compizconfig-settings-manager',i have it installed. i see no setting to move the bar in the unity plugin,"i , i , i","i , i , i"
+"kubuntu didn't have any icons on the desktop, how i add in the trash can there",you can add icons to the kubuntu kde4 desktop.. but they are trying to get away from a cluttered desktop encviroment,you can t the the,you can use the to
+<abinadi>hmm then the vm is oss not alsa -- you should check,"ok, i'll check","i , i m not sure what i was looking for","i i have no idea , i i have no idea , i have no idea , i have no idea"
+"honestly, if i get wow, sl, and bf2142 running, im happy",cadega can run them..quite well,"i , you you have to use the","i , i ll have to go to the"
+is there a way to do things in ubuntu like #eselect opengl set does in gentoo ?,can you describe what that command does?,i think you can to the the,you can use the to
+"how can i boot live linux from usb in ntfs partition,is there any tools for windows to do that?",not that i am aware,i think you can install the,you can use the ntfs partition
+i know a lot of computer newbies even use different accounts on windows why wont they on linux? same login screen where they type their name and password,if those guys are using multiple accounts (which implies they know of the existence of these things) they aren't newbies any more...,"i , you , but i don t know what to do",i don t think you can use enter as a
+i think player is there.. but i don't like it.. server has worked better for me.,i can't seem to find player via synaptic,"i , i m not sure what you re talking about","i , i ll have to go to the"
+yes but i will need to foramt disk ^^? currently i have c disc (windows) and d (free pratition)...,"arcne , if you have a free space partition already setup then format the free space to ext4 , also create a swapfile equal to or larger than your ram",i you have to ?,you can use the to the
+umount with fusermount -u /mount/point,thanks that worked perfectly. i guess i've been using the wrong command.,i m not sure,"i , i ll try that"
+notice a difference?,they probably noticed a distinct lack of old kernel exploits working :p,i m not sure,"i , not sure of the"
+no wep? oh fudge,no that chipset should be able to do all three without an issue,i m not sure,i i ll try that
+see if it works,i dont have to be in my home dir to launch it,i i m t know,"i , i i have to"
+so you want me to tell tell people how to use the rm command . ok i am a linux guy,i want that you give people good support if not we dont need you here,"i , i the command line","i , i i m not sure what you mean"
+"no, doesn't work","if the file is in your home directory, you can delete it, even if some else owns it.",i m not sure what you mean,what you you have to do ?
+can someone help me confirm a bug?,"depends, what kind of problem is it?",what is the problem ?,what s the problem ?
+but complains about sbp2,in windows does it assign it a drive letter?,i m not,"i , i , i"
+my frickin ex gf called.,kick her to the curb,i don t know what to do,i you t think it s a
+what version of ubuntu?,this is horrible because i don't want to completely redownload such a file,"i , i m not sure","i , t think i have a , but i"
+if windows is on the first drive. why do you need to remap it?,it's on the 1 drive... which is second ;-),"i , i , i , i","i , i , i"
+i really bet they are apt-getting openbox ;),but openbox is still young and might be buggy. i'd go for fvwm2,i m not sure,"i , t think i have a problem with the , but i don t know what to do"
+i can copy a file but not a directory with scp,"zip, scp, and then ssh to unzip?",i m not sure what you mean,what is the file ?
+not work... i tried... but it's show a blinking 'mac face' / '?',then hold the alt-option key after the chime,i you have to use the,"i , t think you have a"
+ln -s? sorry.. i'm a complete newb.,i don't think you want a hard link. you want a symbolic link,i m not sure,"i , t know what you re talking about"
+"i am afraid the thread doesn't help me any further - nfs was already running properly, but after the connection crashed i can't re-establish it",what does it say when you run the mount command,"i , you you have to do with the",what you you you have ?
+"i had them within quotes, it didn't work.",whitespace breaks structure -- as lame as that sounds it's so true,"i , i , i","i , i have a problem with the , but i have a it s not to be the"
+what do you mean the first restart? i only restarted once,after reinstalling the linux images you are supposed to restart,i don t know how to do it,"i , i , i"
+vmware server does work from the command line ..,how to connect vmware console at 902 port? rdp?,"i , i , it s",i you t know what you mean
+not currently using wpa. just to see if i could get it to connect i had no security on my wireless router.,what do you usually use,i you have to do with the,i you have a wireless card ?
+access them how exactly ?,"thanks, that seems to have worked.",i have to,"i , t think it s a"
+update-grub should take care of that. however that should be run automatically if you install a kernel from ubuntu,when the update-manager ran it asked for an option i think i gave it the wrong one.,"i , i i can t it","i , i i i have to install the kernel from the"
+"ah, yes i know but what i am looking for is for a way that the color code will be automatically inserted","i refuse to answer that question based on my personal beliefs, and my complete lack of knowledge regarding xchat scripting. try #xchat (in freenode).",i think you can to the the,i think you can to the the package manager
+no wifi detected and the broadcom driver that i initially installed is no longer available in the additional drivers dialogue,you upgrade to a new distribution?,"i , i the problem",what is the problem ?
+!beryl | raymondjtoth,what the problem me-afk ?,i m not sure,"i , i , i"
+"help, im using virtualbox and my bridge conection stops working after certain time, just rebooting the whole computer fix it, what happens?",your comp stops picking up your default gateway try adding your name servers to your /etc/resolv.conf files,you you have to use the to install the,i m not sure if you can t the same problem
+in that example they get an icmp message,that's what i thought.,i m not sure what it was,"i , i ll have to look."
+i want to access xp from ubuntu and vice versa,i just told you. vnc server from your xp box. xtightvncviewer from ubuntu .. is probably the most basic setup.,i you have a live cd,what is the problem ?
+"16:12:25 bob2 | er, oidentd",i think i will have to edit /etc/services too correct?,"i , i","i , t think you have to"
+did u try to uninstall it?,it has never been installed,"i , i , it s","i , i ll try it"
+"uh, i had to restart this machine",that is suitable for #ubuntu-offtopic,i you know how to do it ?,i you t you have ?
+aticonf --initial for first time run,i just avoid ati due to their slowness at taking up open source oses,"i , i m not sure","i , i , i"
+try a different server?,i have.. i tried both se and no,i m not sure,i have a same error
+yes i seen that. i can do that for him,there is a way! http://www.libimobiledevice.org/,"i , i , i","i , i , i"
+"[ex0r] , why not use gtk-gnutella?",i like the ease of frostwire. this is the first time in a month it's done it,i m not sure what you re,i have a idea of that
+my time is worth like 4 cents an hour :p,only because you believe it is,i don t think you can use the,"i , t think you can have a clue what you re talking about"
+"i cant see the >> character, where the >> is one char rather than tw","oh? why not? if you're not, how could you read the characters i wrote?","i , you , and the","i , t know , but i"
+where do windows shares get mounted? i have two that show up in places but aren't accessible to some apps.,type mount you ll see some fat mounted,"i , you you have to install the",you can use the to mount the mount point
+10.04 giving me lots of kernel panics. turning off high graphics reduced but did not remove them. anything else to fix this?,it would depend on the cause of the kernel panics i guess.,i you have to install the and then it,"i , t think you have to use the"
+someone invited you to go to another room on this network,it happens every time i enter this room,"i , i , i",i have a problem with the
+can you compile source?,if i have a directory in which i would ./configure && make is there anything i can run to just turn that dir into a deb,i m not sure,"i , i , i"
+we tend to cut all the words...this is the first time i see that one though,what are you talking about?,"i , i , i","i , i ll try that"
+okay. these are the only two reasons,i have to go now,i is a the same,"i , the same ,"
+i think i need another irc client. xchat is too much chatter with all the quits showing up in the main window,i think you have xchat filter out lines like that.,"i don t know , but i don t know what to do","i , t think you can"
+/dev/sda9 is active swap,aren't you in the live cd ?,"i , i it s","i , i , i ll try it"
+"unfortunately i can't tell you precise values to use, because that's specific to your hardware",np i will go by trial and error :),"i , i it s","ok , i ll try that"
+how do i configure it,"gmail settings, enable pop",i think it,you can t the the file
+"yes, same thing","one other thing to try, 'pci=assign-busses'. that's a stab in the dark, though. that worked for me when trying to get a pc card working.",i have no idea what i,"i , t think you can t the the same of the"
+how do i make a super user?,add the user to the admin group.,you can use to,you can use the user
+i'm a ubuntu newb if you didn't notice.,starting out by trying to compile a kde app in gnome is not the easiest path to take,"i , i it s not","i , i ll try it"
+"and i'm trying to do this on a raid0, mdadm or gparted?",you can;t resize ubuntu while youa re running on it,i think you can to install the,"i have a windows partition , but i have a windows partition"
+well you can use tor in windows as well. your requests would go through a different node bypassing whatever the filter is.,"i know, i'm just making sure you knew it didn't actually involve using a linux command or something on the computers",i i have to use it,"i , i ll try that"
+what are some must have apps?,"my list includes: kdevelop, klickety, konversation, konqueror, and most of all, kate!",i think it s a,"i have no idea , i"
+"timewarp, that means verry little, since only the installer is installed",flashplugin-installer is a misleading name. it actually installs 'flashplugin-nonfree' which is adobe flash 10,i you have to install the,"i , i ll have to do that"
+explain what is happening when you try,any ideas of what i could do?,"i , i it s not",i i have to install it
+what does it mean when apt-get complains 'e: redhat-cluster-suite: ...'? does it mean i'm installing a package meant for redhat?!,"no, the redhat-cluster-suite is a meta package for a bunch of kernel modules iirc","you can t the the , and you can t",you need to install the package
+well... i have philips and flathead :-d,"lol, yeah thats gonna be a problem",i is a,i m not sure what you re talking about
+"i'm not sure, but this one should work for ya: http://rpm.rutgers.edu/repository/ubuntu/pool/multiverse/m/mplayer/mplayer-386_1.0-pre7cvs20050716-0.1ubuntu9_i386.deb","i will try it, thankyou for your assistance","i , i , i m not sure what it is","i , i , i"
+got to / and do sudo ls -lah | grep testserver,?--------- ? ? ? ? ? testserver,"i , i it s not","i , i , i"
+"not sure why this can't be all on the command-line, but there you have it. wish i could find that other command, though.",these two fingerprints are not identical mith me.,"i , i , i , i","i , i ll have to do that"
+i take it the swap partition can be inside the lvm?,"it can be, yes",i you have to install the and then it,"you can to swap partition , and swap , and swap , and swap , and swap , and swap , msdos6 , msdos6 , msdos6 , msdos6"
+love it when it works but jeez i tend to break it a lot lol.,what broke exactly? maybe we can start flooding launchpad with bug reports.,"i , i ll try that","i , i , i"
+"hey guys, i need help installing ubuntu on my laptop.",what issues are you getting? did you md5 test the iso you downloaded?,what is the problem ?,you can have to ask your question
+where is the command line access in ubuntu?,"ctrl+alt+fx where x is number 1 to 7, 7 is the xorg server",i think it s a,"sudo apt-get install apache2 , sudo apt-get install"
+you used the ubuntu ndiswrapper package ?,"yes, got it through synaptic","i , i , i","i have no idea , i"
+but can i add the correct icon myself somehow?,"yes, but i don't know how.",you you want to use the,you can use the to add the to the
+reporting the bug on launchpad would be the best thing to do :p,"i will, but could someone help me get ssh working so i have a possible temporary fix","i , i m not sure what to do","i , i , i i m t know it"
+my command?,ur trying to mount something like mount blah mtpt -o rite? i jsut asked u what did u type,you you have to,i don t think you can try to
+sudo grub-install /dev/sda,"ah, perfect -> found windows 7 (loader) on /dev/sda1",i m not,"i , i ll try that"
+i pm'd it to you,can you please in the future use pastebin?,"i , i m not","i , i ll have to do it"
+kinda of linux n00b here too,- did you try the ubuntu live dvd?,i think it s a,"i , i you have a question ?"
+how is my question off topic?,"didn't see the question just the 'dead here' comment, my bad.",you you have to,"i don t know , but i don t know what you re talking about"
+what package is gnome-tweak apart of?,if you mean gnome-tweak-tool its not in a package it is the package,i think it s a,"i , it s a"
+# kernel /vmlinuz root=/dev/hda2 ro,leave the channel when you make a booboo like that.,i have no idea what you,"i , i ll try that"
+do they all show up in windows?,"yeah. i have two partitions: one is the system one, the other is a data one. then i have some unallocated space. (the 2 partitions are both ntfs.)","i , i , i","i , i , but i"
+"ok, 2 last things: did you install a firefox theme, and is compiz enabled?","no, i have the default firefox theme and compiz is disabled","i , i , i","i , i , but i"
+excuseme.. how is the ftp server for download ubuntu?,could you rephrase that?,"i , the same thing",you can use the server for the
+pardon my stubborness :p so there's no way to have a space in there?,man 5 fstab will help: use \040 in place of the space,"i you have to , and you can t",you can use the to the
+"not if refuse to download any updates, just ignore any update notifications!",running an unsecure os is never a good idea.,i m not sure what you re doing,"i , you have to install the"
+is that for me?,no run this in a terminal $ sudo apt-get install --reinstall libgl1-mesa-glx libgl1-mesa-dri,you can to,"i , you have to do a new version of ubuntu"
+that was the faq i tried,"i can't say anything about their method, but i forwarded the port in the virtual server area and it worked","i , i , i",i you t know what you re talking about ?
+should i be able to get better resolution when running from cd ? or 800x600 is normal ?,this depends on your vesa bios and monitor,i m not sure what you re using,you can t the cd to the cd
+"yeah, do an update, and make sure your sources.list entries are all kosher",i don't think the 13th time will exactly be a charmer do you?,"i , i , i","i , i i i have to install the package"
+you see this last?,"http://paste.ubuntu.com/71921/ (my laptop isn't acer aspire one, but...)",i m not sure what it is,"i , i , i"
+i cant find any docs on google,you could via a vpn,i m not sure what you mean,"i , t think you have a problem"
+can you log in?,yes but i am at /,i m not sure,"i , i ll try it"
+"that file was bigger than the last time -- silly me, trying to paste it page-by-page from a root vim session.",so you want to use grub2 in the install in sdc2?,i is the the same thing,"i , i , it s not the root password"
+something like yes. i am assuming you know how to make a working shells script,i made a .sh file but i can't execute it without sudo *lol*,"i , i i m","i , i ll have to do that"
+what is your graphics card?,it is nvidia quadro nvs 135m,"i , i , i","i have no idea , i"
+for compile google chrome,but... you can install it from their site?,i m not sure,"i , i i don t know what you are talking about"
+hmm not realy but i like to work on a system that does the job easy,"well, gnome 3 seems to be in the regular oneiric repos","i , you can t it to the","i , i you have to do with the ?"
+is today like.. troll day?,well there's no school on the weekends,i is a good idea,"i , it s a"
+"i'm trying to install my nvidia drivers, however i need to turn off 'x'... how?","you mean the binary from nvidia , /etc/init.d/gdm stop from ctrl-alt+f1 - f6",you can to the the,you need to install the restricted drivers manager
+"read you mobo manual, and get comfortable using bios",i am comfortable using the bios i use them frequently,i i have to install the and it,"i i have a problem with the , i i have to have a bios and the bios"
+does playonlinux work with 'games for windows'?,i think that's what it's for.,i m not sure what you mean,"i have no idea , but i"
+ok no one needs help :),"nope all quite here, take the night off",what you want to do ?,what s the problem ?
+anything i should know before i start?,"yes, that source games don t work well with wine",you can t the the,you can t you have to do it
+as bad as in 32 bits but not worse ;),"well, last time i checked it was worse (no mouseclicks registering, and constantly dying). what about the ati drivers for the 57xx series?",i m not sure what i was,"i , t think i have to"
+you might try going to #ubuntu-effects and ask there,how do i remove emerald theme manager,"i , i , i m not sure",i i ll try that
+question. to install ubuntu do i need another operating system on the hardrive? or does it install from the bootscreen?,it installs from the live cd,"i think you can to the the partition , and then the the","you can install the , and you can install it"
+the article notes that anything 2.0.x should be enough.,good to know thanks. it gets scary when i see it and don't expect it. :),"i , i , i , i","i , i , i have to"
+"search on how to geeks site, u may just be supprised","yep, maybe i will.. maybe i will, thanks","i , i , i","i , i , i"
+i have it set up but getting errors,what do the errors tell you?,i you have ?,you need to add the gw gw gw gw
+"yes, beagle",candlelight i found something about that... and people have had success.,i m not sure,"i , i , i"
+"reconfigure xorg, complain later","im starting complain since ubuntu 7.04 - 7.10...... bad!!!! not working on my laptop. 8.04 work, but nvidia crash... no no no no....",i m not sure what it is,"i , i , i have a problem with the , but i have a new sound card"
+"you inherit some heavy performance boosts on math heavy applications, as well as some headaches with 32-bit only things.",floating point or fixed point math? are they both faster under 64bit?,"i i have to do with the , i m not sure","i , i , i"
+is there a way to list what commands are being entered by another user logged onto the same server if i am root ?,you could check their history file,you can t the the root password,you can use sudo to
+is there a wireless macro? seems a popular question heh,i still can't seem to get it working,i think it s a,what s the problem ?
+i.e. using zgv,do u know how to configure it? i was unsuccessfull,i have to,"i , i , i"
+"well, not exactly ;-) it was 755 before, so was running fine from the cmd line",i didn't give sufficient details indeed,"i , i ? ?","ok , i ll try that"
+sudo dpkg -i ../*.deb,i did that with no errors,i m not,"i , i i i have to install the package"
+20 mb c:\boot? :|,got a problem with it?,"i , i m not sure","i , i , i"
+it does not?,ubuntu uses 'sudo' to keep utter n00bs (and others who think they're infallible) from 'shooting off their feet',i m not sure what it is,"i , it s not a"
+did ubuntu 8.10 now support sata on 4530?,"#ubuntu+1 for intrepid questions, thanks.",i m not sure what it is,"no , i have a fresh install of ubuntu"
+couse it shows splash and doesnt turn it on,most of it yes. some scripts may not run as they are looking for a kde environment,i i can t it,i you t know what you mean
+"or ssh -xc you@there.com and when you get a shell prompt, just run an x app. say firefox, xchat, etc",i keep getting 'cannot open display',"i , i , i , i , i","i , i ll try that"
+or just some megs?,"no, just some megs.",i m not sure,"i , t have a problem"
+"ok, that should be good enough. remember to run anti-virus on them before you copy them back again, lest you reinfect your new system...",what antivirus do you suggest?,"i , i it s not","i , i ll try that"
+what card you use?,i've got the drivers nvidia-glx,i m not sure what i was,"i have a idea , i i have a d-link the"
+hi all - does anyone have upstart scripts for ushare and squid?,should be about 5 lines :p,you you have to install the,you can use the to
+"check out blackbox, then",everyone but linux hates kde,"i , i it s","i have no idea , but i ll try that"
+the new upgrade to 11.10 just removed my gnome classic !!! i dont want crappy unity.. how to install metacity and gnome2 ??++,"you can't, gnome 2 is no longer available.","i think you can t , but you can t",you can install the packages from the
+i had to apply thermal paste to my macbook pro because they ladled it on like candy,no it was not hot while using vista,"i , i , i , i m not sure","i , t think you have to have a problem with the"
+what to do?,repeat in english or use #ubuntu-pl,i m not sure,i m not to get a private message
+no terminal desktop,cd /path/to/desktop (replace that with the actual path),i have to do,what is the problem ?
+stupid caps key,"i tried sudo apt-get install qmake, i'm really new to this stuff",i m not sure,"i , i , i"
+"where do i find and change the settings for the 3d-effects if i wan't more control than just: none, normal and extra? (i'm on ubuntu 7.10)",you need to instal the compiz control manager...get it from add/remove,i think you can to the the file,you can use the to
+"anyway, let me understand, you have a root password in ubuntu?",yes i booted from the cd 5.04 and typed 'expert',i m not sure what you mean,"no , i have no idea how to do that"
+is that latest?,"8.10 is, and 9.04 will be soon.",i m not sure,"i , it s not"
+"what happened, seriously?",#ubuntu-studio and please watch your language,i have to install the,"i m not to get a new version of the , but i have to install the"
+does some one know for what is the package 'ubuntu-desktop' ?,it ensures everything else is installed,i think it s a,"i , t think it s a"
+that's like the biggest sign of someone doing something malicious.,yea someone was helping me this afternoon that way thats why i asked i can keep up fine lol,"i , i , i","i , i , i"
+"you could boot to a linux cd, mount your ubuntu system, and set up grub again to include windows","i'm a big newb to linux terminal, do you know a good write up for this?","i , i it s",i i have to mount it
+"have you left the system for a while while it installs? i have a 800mhz 128mb system that looked like it had hung, but wasnt",":samma31 i think i left it for maybe 20 minutes, it was a brown screen with a small arrow curser","i , i ll try it","i , i , i"
+no it was not hot while using vista,whats your loadavgs like?,"i , i it s","i have a idea , i don t know what to do"
+i have installed xorg on ubuntu server and only want to startx when i want to watch a movie,"okay, did you install a window manager?","i , you you have to",you can t the to the
+did you suspend the process?,"no, something crashed and it looks like the terminal detached",i m not sure,"i , i , i"
+never done it myself. i think you should look up the xorg xrandr extension. xrandr has to be activated in xorg.conf and then look up man xrandr,"xrandr commands throw me errors, dont know why","i , i ll try that","i , i i i have to do that"
+java -jar whatever.jar,it's so easy.. how could we have not known that,i m not sure,i i have a sony vaio
+surely there's some error message going on there. read the xorg log ;p,where is the xorg log?,i have no idea what i was looking for.,"i , i have to do that"
+what could i have done to my /etc/crontab to have made it so it doesn't start my scripts on restart?,what seems to be the problem?,you can t the the file in the terminal,you you have to restart your router
+needed for browsing for example,"its not enough to me, could you draw it?",i m not sure,"i , i ll look for the"
+it's still doing it,remove the splash and quiet lines from the kernel line in grub and see if you can figure out where it is trying to load the module,i you have to do ?,"i , it s not the same"
+can anyone tell me the best way to backup your installed packages?,what's the intention of the backup?,you can use the to the the,"you can use synaptic ,"
+is there any good desktop recorders for linux? is istanbul any good?,take a look at kazam too http://launchpad.net/kazam,i think you can to,i think it s a
+i have to go now,thanks.. :) btw.. i've started following your blog. ;),you can t,i you have to install the
+this is more of a 'cross-grading'. most of the packages in etch are the same versions as dapper.,"not sure if you've tried it yet but, feisty isnt too bad","i , i m not sure what you re doing","i , i i m t know it s a"
+"you wont miss much anyway, you can still install xbmc on ubuntu and set it as a default session",yer.. just wanted to really stick with versioning that i know is well supported,"i , i , i , i","i , i i i have to do with ubuntu"
+i have my proxy's ip. thanks for you help!,"if you want to fix that proxy permanently, set it in /etc/environment",i m not sure what you mean,what s the problem ?
+a phone with bt but no wifi? strange :p,"lol all phones have bt these days, even $120 (cheap) ones.","i , i , i",i m not sure what you mean
+you mean with pre-load or what,turn off pnp bios while your at it,i m not sure,"i have a the same thing , but i have a the same thing"
+are you a real person or a bot?,"i'm a dude, and a reg in here",i m not sure what it is,"no , i don t know what you re talking about"
+an italian computer magazine rag,"heh, a misinformed magazine",i i have to,"i , i m not to"
+ive looked everywhere on the thing and havent found much,"no, don't think so",i think it s a,you can the command line
+can anyone recommend a pop3-scanner which can delete spam automatilly with one-made rules before thunderbird download them?,you can use fetchmail and spam assasin (can't spell it),i think it s a,i think it s a
+"﻿is possable to add exceptions for some theme, eg i dont want that my current dark theme apply eg to openoffice and limewire?","naaaw i don't think so, 2gig ram here and it is really nonstop like a beagled gone wild or so",you can t the the,you can use the to use the
+any ideas on as too why that is?,what player are you using for music and watching dvds,you you have to use the,"i , t have a clue , i don t know what you have to do"
+try sudo?,"my eth0 is recognized in ubuntu, but not in beatrix. wondering if there's a way to kickstart it in the terminal",i m not sure,"i , i , i"
+anybody know how to open a chm e-book in ubuntu?,"look for gnochm, i'm not sure if it's included in ubuntu",i think it s a,you can use the in the
+"sorry, figured people may know enough to run 1 command as root w/o breaking it",someone who doesn't know what groups (s)he is in?,i you have to use the,you can t to use sudo
+move the devices to different slots (seriously)_ and no you can't go to 2.4 with edgy the world would fall appart,"i tried plugging it in to everything (seriously, even usb ports ;) (if i only had any..) )","i , i , i","i , i ll try that"
+"hello, how can i downgrade an application (wine), is that possible?",apt-get install package=number of version,i think you can to install the,you can use wine for wine
+where can i find a fast torrent for ubuntu 6.10,use th eftp! it was fat for me!!,the command line is the,you can download the source package
+"and if you have any questions, we have life chat on the website","offtopic here, also considered spam. careful, you might get banned :p","i , i ll try it",i have a problem with my laptop
+i tried to type sudo apt-get install ubuntu-desktop and sudo apt-get install --reinstall ubuntu-desktop,and can you pastebin the output...?,"i , you you have to do it","ok , i ll try that"
+use #flood then,are you in flood?,i can t,"i , i , i"
+checking for xml::parser... configure: error: xml::parser perl module is required for intltool,install that perl module then,"i , i m not sure what you re doing",i you t have a ?
+ubuntu-desktop is just a metapackage,which i already have re-installed,i have to install it,"i , i i i have to install it"
+whats the deal?,e [14/feb/2007:23:32:10 +0000] cupsdauthorize: local authentication certificate not found! <-- cups is saying this. any suggestions?,i m not sure,"i m not sure , but i don t know what you re asking."
+"well, if you can't find it, time to write your own module. is it really worth the trouble?",my boss thinks so :d,i m not sure what i was,"i , i , but i don t know what it s"
+oh here we go system76.com,thank you. i need parts and accessories more so then systems,"i , i m not","i , i , i"
+no problem! im going to go play some quakelive now =),wow the transparent hahah i love it,i you have to use the,"i , i ll have to go back to the"
+ya im glad b/c the old version is buggy,has it finished compiling? i need to go away soon,"i , you you have to","i , i ll have to go to the"
+"yeah that is obviously a sudoers error, if you don't have a root account you are going to need to fix it in live cd","yeah i thought so, arg.","i , i the problem with the",i have a idea how to do it
+i have two of them,are you running 7.04 or 7.10?,what you want to do ?,"i , i , but i"
+hi! are there any significant improvements in the memtest function of the ubuntu cd since breezy?,memtest kinda hasn't changed,i think it s a,i think it s a
+had something pop up saying 'you should run this program as 'super-user',prepend the command with sudo or for graphical applications use gksudo,"i , i , i it s t work","i , i , i"
+you're always so helpful,beleive it or not i actualy am,i m not sure what you mean,"i have no idea , but i m t know how to get it to"
+yes sudo -i changes you back to root /,"if you dont want to hear, please stop supporting here",i have to do that,"i , i ll try that"
+have you tried booting anything else via usb?,ask - yes. same thing happened. i'm trying a different tactic right now. we'll see if this works.,"i , i it s not",i have a usb stick with the usb stick
+can someone tell me what i do with a .tar.gz.part file?,".part usually means it's just a part of the file, which hasn't finished downloading.",you can t the,you can use the file file
+why would you want to?,"i want to flash my phone from linux, and i need those drivers to do it",i m not sure what you mean,i m not to get a to
+i am ubable to do that because my old laptop always loads 'low-level graphics mode only for this session'.,"sounds like a video driver problem to me, what video card do you have?",i you have to install the,"i , you have to do that"
+how can i get rid of gdm and use startx to log in?,"you can just manually remove the package, if you really have to.",you can use the to the,sudo apt-get remove --purge apache2
+why would you say that?,"because there are bugs found all the time, and not fixing security holes means you're vulnerable.",i m not sure what you mean,i m not to get a new to
+yeah i agree. but if only way to unbork .....? ;),since sunshine only has one system on the net and its the one that's broken i can't feed sunshine commands here while he fixes it...,i you have to,"i , you have to do that"
+i'm going to reboot to get to vm that needs fixing now :).. thanks for the help regarding grub. ;),"for changin default grub, edit /etc/default/grub, there entries count from 0 up, change the line default=n to according number, if needed","i , t know , i m t know",you can t to the the
+mic should have a 20db boost option someplace,didn't see it. pretty sure that's card specific.,i is the same,"i , i , but i"
+i guess i was confusing install.sh and autogen.sh so revoke my comment about poor docs..it works fine here,"strange, it didn't appeared on my pc.",i you have to do with the,"i , you have to do that"
+i've rebooted many times... they're both installed.. according to synaptic... techno_freak,which -17 packages specifically are installed?,"i , i it s","i , t think you re right."
+where do i get the settings package from,"at the same way you have fetched the nvidia-glx package, just by typing 'sudo apt-get install nvidia-settings'",i think it s a,"you can the package manager , or you can use the"
+should give a clue,only after it drops?,i can t find it,i i have a idea how to get it to
+"if i want to do it manually, what file do i have to add the line?",didn't the bot tell you? /etc/rc.local,you can t the the file,you can use the command line
+"a /home partition seems convenient to me. however, i want to keep installing applications","tar and an external drive is all you need. actually, backuppc is _fantastic_, i'l look into it.",i m not sure what i was,i think you can to the the partition partition
+tell us the message you get and what you are installing. use paste.ubuntu-nl.org. do not paste in the channel,just a security message and i shuold look into it,"i , i ll try that",i i t see the i am not to get the to
+well how would i use git? it is for c,"well your school would have a repo setup, but if it's code source control is ideal :)",i think it s a,you can use the for that
+yeah my phone doesn't have wifi otherwise i could just connect to the local wlan,a phone with bt but no wifi? strange :p,i i have to do it,what you you you have ?
+"i think my error is i installed abunch of kde apps from synapitc first, then kde desktop, then kubuntu",that should in theory work,"i , i it s not","if you have a , , you can try to install it"
+how do i check to see if someone rootkitted me,rockets are often used to go to different places very fast,you can to the,you you have a look at the
+how do i mount a windows shared folder on my system?,you can mount whole drive,do you have a router ?,mount it in /etc/fstab and then mount it
+"dont use dyslexisa as a crutch, get over it and move on",at least spell it right :>),"i , i , i , i m not sure what i was","i , i i have a"
+i have here 2 hours and nobody answrs me,i was here 14 hours yesterday and didn't get any of my issues resolved.,i you have to do ?,i you t have a problem
